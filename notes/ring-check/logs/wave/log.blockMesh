@@ -1,0 +1,172 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh
+Date   : Dec 26 2026
+Time   : 11:40:08
+Host   : (taken out)
+PID    : (taken out)
+--> FOAM Warning : 
+    From function Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 494
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+--> FOAM Warning : 
+    From function Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 494
+    PWD is not the cwd() - reverting to physical description
+Case   : (taken out)
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 16
+		Number of boundary faces : 64
+		Number of defined boundary faces : 64
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list...
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 1 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 2 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 3 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 4 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 5 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 6 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 7 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 8 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 9 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 10 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 11 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 12 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 13 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 14 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+    Block 15 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+
+There are no merge patch pairs
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (-0.07 -0.07 0) (0.07 0.07 0.4)
+  nPoints: 14400
+  nCells: 12288
+  nFaces: 38912
+  nInternalFaces: 34816
+----------------
+Patches
+----------------
+  patch 0 (start: 34816 size: 3072) name: walls
+  patch 1 (start: 37888 size: 512) name: inlet
+  patch 2 (start: 38400 size: 32) name: out0
+  patch 3 (start: 38432 size: 32) name: out1
+  patch 4 (start: 38464 size: 32) name: out2
+  patch 5 (start: 38496 size: 32) name: out3
+  patch 6 (start: 38528 size: 32) name: out4
+  patch 7 (start: 38560 size: 32) name: out5
+  patch 8 (start: 38592 size: 32) name: out6
+  patch 9 (start: 38624 size: 32) name: out7
+  patch 10 (start: 38656 size: 32) name: out8
+  patch 11 (start: 38688 size: 32) name: out9
+  patch 12 (start: 38720 size: 32) name: out10
+  patch 13 (start: 38752 size: 32) name: out11
+  patch 14 (start: 38784 size: 32) name: out12
+  patch 15 (start: 38816 size: 32) name: out13
+  patch 16 (start: 38848 size: 32) name: out14
+  patch 17 (start: 38880 size: 32) name: out15
+
+End
+

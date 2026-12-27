@@ -1,0 +1,8 @@
+{
+  "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "tests": 384,
+  "max_peak_error_K": 0,
+  "max_band_error_K": 0,
+  "max_mass_error_kg_s": 0,
+  "anchor_changed": false
+}

@@ -1,0 +1,281 @@
+{
+  "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "command": "bash rebuild.sh",
+  "exit_code": 143,
+  "scope": "New folder with original two prediction files and source, fresh Python 3.12 virtual environment and npm ci, existing system libraries, Node and download caches. No CFD. The three contrast outputs ran separately in this same environment during the replay. The revised page sources were copied before the final bundle. The archived rebuild includes both added commands. Internal repeat, not an independent empty-machine test.",
+  "rows": [
+    {
+      "file": "blind-predictions.csv",
+      "reference": "6e1232ee9010626c3337944de4a506e3825481365af175cbcf97e8a1dcb9e0b4",
+      "repeated": "6e1232ee9010626c3337944de4a506e3825481365af175cbcf97e8a1dcb9e0b4",
+      "exact": true
+    },
+    {
+      "file": "breaking.csv",
+      "reference": "d9098a86455f1e62d6c1e63e3c53839c7477f383b83c9c3cd80c33e6996f7d85",
+      "repeated": "d9098a86455f1e62d6c1e63e3c53839c7477f383b83c9c3cd80c33e6996f7d85",
+      "exact": true
+    },
+    {
+      "file": "contour-results.json",
+      "reference": "446f835377734bcc71dddad98d0ed6b0c3e193c1034e4b1ae694a57645766563",
+      "repeated": "446f835377734bcc71dddad98d0ed6b0c3e193c1034e4b1ae694a57645766563",
+      "exact": true
+    },
+    {
+      "file": "contour.json",
+      "reference": "8e991d0369bccbf35b6970a36f98c93500660bb638bb095e6480e9afe42a31d8",
+      "repeated": "8e991d0369bccbf35b6970a36f98c93500660bb638bb095e6480e9afe42a31d8",
+      "exact": true
+    },
+    {
+      "file": "contrast-check.json",
+      "reference": "61d63083cbe6b702c58f976e86e74e75ddf0fc098eb235fb6850294f3aa1aeee",
+      "repeated": "61d63083cbe6b702c58f976e86e74e75ddf0fc098eb235fb6850294f3aa1aeee",
+      "exact": true
+    },
+    {
+      "file": "contrast.csv",
+      "reference": "ddaa685aa5127e89725bbd9b8787b2990d36adfb32a7a05137485a44c620d38a",
+      "repeated": "ddaa685aa5127e89725bbd9b8787b2990d36adfb32a7a05137485a44c620d38a",
+      "exact": true
+    },
+    {
+      "file": "crossover.json",
+      "reference": "4b545b4acc2d78b95d4798c3c798cb758a33d9240cdfc82b5f53af1b0b57f7e4",
+      "repeated": "4b545b4acc2d78b95d4798c3c798cb758a33d9240cdfc82b5f53af1b0b57f7e4",
+      "exact": true
+    },
+    {
+      "file": "curves.svg",
+      "reference": "0abbcaeba95621849d3b764d316a10d99121c26569f88ecd41d41300583f580e",
+      "repeated": "0abbcaeba95621849d3b764d316a10d99121c26569f88ecd41d41300583f580e",
+      "exact": true
+    },
+    {
+      "file": "cycle.json",
+      "reference": "8a3fc579ba03fe460b16d6d98bab11c67f4fee4dc1cb2ee16bc82c063dd924bf",
+      "repeated": "8a3fc579ba03fe460b16d6d98bab11c67f4fee4dc1cb2ee16bc82c063dd924bf",
+      "exact": true
+    },
+    {
+      "file": "cycle.md",
+      "reference": "a3f28b50d15ec91076410b2e701bb14730d4c44c3ab390d6821bb7c910421bbb",
+      "repeated": "a3f28b50d15ec91076410b2e701bb14730d4c44c3ab390d6821bb7c910421bbb",
+      "exact": true
+    },
+    {
+      "file": "display-check.json",
+      "reference": "0bdc97c0fc80c27d963d2e7101cb1a2751465bb50c2e2f303477b8b9e172a295",
+      "repeated": "0bdc97c0fc80c27d963d2e7101cb1a2751465bb50c2e2f303477b8b9e172a295",
+      "exact": true
+    },
+    {
+      "file": "first-checks.json",
+      "reference": "cd90f370e7b2c99e3ef84b2d51d90d46c6d7209887255a14f09c7cf178f152f7",
+      "repeated": "cd90f370e7b2c99e3ef84b2d51d90d46c6d7209887255a14f09c7cf178f152f7",
+      "exact": true
+    },
+    {
+      "file": "first-design.json",
+      "reference": "e794692044ff243a2eb23c4ef7d068398e483cc5dd94dab629ea1c03fef9528f",
+      "repeated": "e794692044ff243a2eb23c4ef7d068398e483cc5dd94dab629ea1c03fef9528f",
+      "exact": true
+    },
+    {
+      "file": "fixed-skin.csv",
+      "reference": "1e8f79fca37bcb1291c1ddee147988990023a90180bb6483d57125201aa23728",
+      "repeated": "1e8f79fca37bcb1291c1ddee147988990023a90180bb6483d57125201aa23728",
+      "exact": true
+    },
+    {
+      "file": "groove.png",
+      "reference": "a12be7a8f6faf61389d4c1443c72f2e8f014a64330f98b9937e0d68be3594bd5",
+      "repeated": "b216567a28005fc5165c5e1f1cae5476daa968ab8c4d30449462f797eb1d81d5",
+      "exact": false,
+      "channels": "RGB, 8 bit",
+      "rms": [
+        0.15039410210946041,
+        0.03881011451778967,
+        0.02713739886345512
+      ],
+      "max_abs": 13
+    },
+    {
+      "file": "index.html",
+      "reference": "55811da272c347a7dd11858b1b31a00752002afad058c343f8707e60bbb1eaa2",
+      "repeated": "55811da272c347a7dd11858b1b31a00752002afad058c343f8707e60bbb1eaa2",
+      "exact": true
+    },
+    {
+      "file": "misses.csv",
+      "reference": "721aa7b8547af3d960357f7134adbd8e3e06aa7c94d1adc5d0eed5e8431a9760",
+      "repeated": "721aa7b8547af3d960357f7134adbd8e3e06aa7c94d1adc5d0eed5e8431a9760",
+      "exact": true
+    },
+    {
+      "file": "misses.md",
+      "reference": "566bef529cb24e9fa847d0c3a932091da82cce82258b96e26a05f9e7ca01f3ff",
+      "repeated": "566bef529cb24e9fa847d0c3a932091da82cce82258b96e26a05f9e7ca01f3ff",
+      "exact": true
+    },
+    {
+      "file": "network-checks.json",
+      "reference": "96fface84686fdf6beef22e3140c44df7e9e7f4673e73ee1ed61417c637bd33e",
+      "repeated": "96fface84686fdf6beef22e3140c44df7e9e7f4673e73ee1ed61417c637bd33e",
+      "exact": true
+    },
+    {
+      "file": "one.png",
+      "reference": "2497d6827316ca8eeef64666945fad83ca630b9fbdac3cb3203c6a3472df7da2",
+      "repeated": "f8c2ef2bb2e5e40b8b191fab9316760eec4f00934bb516be7967d78fd833c24c",
+      "exact": false,
+      "channels": "RGB, 8 bit",
+      "rms": [
+        1.9518894588634232,
+        1.7427696239648753,
+        1.526742267459896
+      ],
+      "max_abs": 32
+    },
+    {
+      "file": "parent-comparison.json",
+      "reference": "e4c88547b6f58a69db6c911540cc2743309df6b9aa70025e3a0da8af7d4d57f0",
+      "repeated": "e4c88547b6f58a69db6c911540cc2743309df6b9aa70025e3a0da8af7d4d57f0",
+      "exact": true
+    },
+    {
+      "file": "posted.3mf",
+      "reference": "b8708fc5d90c4a5595ebfa76a5940214a1595b18596974fcb4e1597360821dcc",
+      "repeated": "b8708fc5d90c4a5595ebfa76a5940214a1595b18596974fcb4e1597360821dcc",
+      "exact": true
+    },
+    {
+      "file": "poster.png",
+      "reference": "c1e1e224e2f39e3ccb19a110a8ac18d0d51a82e01d5ee978f58f5b8e446fc826",
+      "repeated": "d1eb10d4570535b13f279a8d5d41fa32661ffca9e6f32828bebac649aa4ec601",
+      "exact": false,
+      "channels": "RGB, 8 bit",
+      "rms": [
+        2.4628520482644123,
+        2.1228225694522047,
+        1.8309020675482293
+      ],
+      "max_abs": 30
+    },
+    {
+      "file": "power.csv",
+      "reference": "b2ce61b7113e292af50494ba9e30956689f3b81ac8e6f15faa9218f9718ed4f7",
+      "repeated": "b2ce61b7113e292af50494ba9e30956689f3b81ac8e6f15faa9218f9718ed4f7",
+      "exact": true
+    },
+    {
+      "file": "probes.csv",
+      "reference": "278a5b64f96884599bea054429e120d1729ccd80df5689215ba8ee67b49dd353",
+      "repeated": "278a5b64f96884599bea054429e120d1729ccd80df5689215ba8ee67b49dd353",
+      "exact": true
+    },
+    {
+      "file": "reconstructed.3mf",
+      "reference": "cb61121dbf2cb42447d005f1fb4bc6d20f6e2ba6c4171fe501f623bd4f8d7c32",
+      "repeated": "cb61121dbf2cb42447d005f1fb4bc6d20f6e2ba6c4171fe501f623bd4f8d7c32",
+      "exact": true
+    },
+    {
+      "file": "reconstructed.json",
+      "reference": "7763005e684034558045cb56362e470951b9dd9c9731f8ca2dc3730d9d286054",
+      "repeated": "7763005e684034558045cb56362e470951b9dd9c9731f8ca2dc3730d9d286054",
+      "exact": true
+    },
+    {
+      "file": "redraw-checks.json",
+      "reference": "ac5b3b92ffab061bb1b40b0729fd9e566acb0bfc20da5b9a66295078fa12479d",
+      "repeated": "ac5b3b92ffab061bb1b40b0729fd9e566acb0bfc20da5b9a66295078fa12479d",
+      "exact": true
+    },
+    {
+      "file": "redraw.csv",
+      "reference": "b543809b450d30c5815e99f847aaad346e7a835ad3792ac6064a2e4f99b0b202",
+      "repeated": "b543809b450d30c5815e99f847aaad346e7a835ad3792ac6064a2e4f99b0b202",
+      "exact": true
+    },
+    {
+      "file": "redrawn.3mf",
+      "reference": "1e3908d8262faacf82366158a826d88eb9d1ceaf27e1dcd4e5732557fe5adf6a",
+      "repeated": "1e3908d8262faacf82366158a826d88eb9d1ceaf27e1dcd4e5732557fe5adf6a",
+      "exact": true
+    },
+    {
+      "file": "redrawn.json",
+      "reference": "220acf802e8d168cfea89a6a4e71b31644ae904cc0e4e263629a868837eb05d1",
+      "repeated": "220acf802e8d168cfea89a6a4e71b31644ae904cc0e4e263629a868837eb05d1",
+      "exact": true
+    },
+    {
+      "file": "sign-threshold.json",
+      "reference": "6a37e175d215c7221ed548d3d98d338a5c2d3eb5ed5d52ebb14122a174358092",
+      "repeated": "6a37e175d215c7221ed548d3d98d338a5c2d3eb5ed5d52ebb14122a174358092",
+      "exact": true
+    },
+    {
+      "file": "solids.json",
+      "reference": "01bdd386083859cc3cbea81263e6bdd8f4fed6962f40cf0485207921d45a569d",
+      "repeated": "01bdd386083859cc3cbea81263e6bdd8f4fed6962f40cf0485207921d45a569d",
+      "exact": true
+    },
+    {
+      "file": "table.json",
+      "reference": "31c16c172a2db4dc97d92e25e07099ef7bd2fbe37891b55fc16f182e30aa3bbf",
+      "repeated": "31c16c172a2db4dc97d92e25e07099ef7bd2fbe37891b55fc16f182e30aa3bbf",
+      "exact": true
+    },
+    {
+      "file": "thermal-cases.json",
+      "reference": "0c97328c70a7c56a48eec9728c7e47f15e2faaf6348b08eb1429ba2c884e4d0b",
+      "repeated": "0c97328c70a7c56a48eec9728c7e47f15e2faaf6348b08eb1429ba2c884e4d0b",
+      "exact": true
+    },
+    {
+      "file": "thermal-checks.json",
+      "reference": "5d69de993761b45aa55a8e9e8b42032884b3720a75c932abd727503642c3709d",
+      "repeated": "5d69de993761b45aa55a8e9e8b42032884b3720a75c932abd727503642c3709d",
+      "exact": true
+    },
+    {
+      "file": "thermal-design.json",
+      "reference": "f7d5703d5fb6973b1203fcb9d7ca371be32e9aa1e20383b7ad8e366b4f9cb81a",
+      "repeated": "f7d5703d5fb6973b1203fcb9d7ca371be32e9aa1e20383b7ad8e366b4f9cb81a",
+      "exact": true
+    },
+    {
+      "file": "thermal-map.json",
+      "reference": "c34ae5929b711319c153a94a7ed3e60d0877bce40e70f3ee02d8c748f2590be1",
+      "repeated": "c34ae5929b711319c153a94a7ed3e60d0877bce40e70f3ee02d8c748f2590be1",
+      "exact": true
+    },
+    {
+      "file": "thermal-scores.json",
+      "reference": "504a6c7664a44620d700dcb9bfa1dad2433c74417e12ae0e1b8f71d6e0245410",
+      "repeated": "504a6c7664a44620d700dcb9bfa1dad2433c74417e12ae0e1b8f71d6e0245410",
+      "exact": true
+    },
+    {
+      "file": "verification.json",
+      "reference": "0df9021d29a30e3f1671e54dfcf0e75176c0a27ab54805d67bb5a8489d0283c4",
+      "repeated": "0df9021d29a30e3f1671e54dfcf0e75176c0a27ab54805d67bb5a8489d0283c4",
+      "exact": true
+    }
+  ],
+  "resumed_steps": {
+    "second_and_cycle_and_bundle": 0,
+    "both_path_traces_and_crop": 0
+  },
+  "interruption": "First process terminated during the final steps. Repeated from source/second.py onward in the same environment. No uninterrupted end-to-end claim.",
+  "added_commands": [
+    "node source/contrast-test.js",
+    "python source/contrast-check.py"
+  ],
+  "exact": 37,
+  "photographs_included": true,
+  "picture_check": "Each difference uses decoded 8-bit RGB. Same geometry, engine and bell input SHA-256 metadata and sample count on the whole view. Identical mesh coordinates, indices, material and part arrays. The cause of the pixel discrepancy is not established."
+}

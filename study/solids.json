@@ -1,0 +1,156 @@
+{
+  "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "sectors": [
+    {
+      "vertices": 4710,
+      "triangles": 9416,
+      "edges": 14124,
+      "euler": 2,
+      "volume_mm3": 2649.9388694194336,
+      "shells": 1,
+      "boundary_edges": 0,
+      "z_mm": [
+        -38.0,
+        38.0
+      ],
+      "count": 96,
+      "sector_count": 6,
+      "degrees": 22.5,
+      "stations": 3,
+      "cut_faces_mm2": [
+        203.30000000000015,
+        203.30000000000015
+      ],
+      "measured_mm": [
+        {
+          "z": -38.0,
+          "inner_radius": 52.0,
+          "wall": 0.7000000000000028,
+          "width": 1.2999999999999974,
+          "rib": 2.1491739712092794,
+          "depth": 2.0,
+          "floor_chord": 1.2999999999999974
+        },
+        {
+          "z": 0.0,
+          "inner_radius": 40.0,
+          "wall": 0.7000000000000028,
+          "width": 1.299999999999999,
+          "rib": 1.3637535020801794,
+          "depth": 1.9500000000000028,
+          "floor_chord": 1.299999999999999
+        },
+        {
+          "z": 38.0,
+          "inner_radius": 53.99999999999999,
+          "wall": 0.70000000000001,
+          "width": 1.2999999999999987,
+          "rib": 2.280076031652613,
+          "depth": 2.0,
+          "floor_chord": 1.2999999999999987
+        }
+      ],
+      "throat_mm": {
+        "z": 0.0,
+        "inner_radius": 40.0,
+        "wall": 0.7000000000000028,
+        "width": 1.299999999999999,
+        "rib": 1.3637535020801794,
+        "depth": 1.9500000000000028,
+        "floor_chord": 1.299999999999999
+      },
+      "end_faces_mm2": [
+        40.96586194213796,
+        43.086457848302196
+      ],
+      "integral_mm3": 2649.944979332255,
+      "relative_error": 2.3056753514216766e-06,
+      "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+      "file": "posted.3mf",
+      "file_sha256": "b8708fc5d90c4a5595ebfa76a5940214a1595b18596974fcb4e1597360821dcc",
+      "nonincident_pairs_after_broadphase": 57686,
+      "nonincident_intersections": 0,
+      "parameter_comparison": {
+        "stations": 41,
+        "maximum_width_error_mm": 3.1086244689504383e-15,
+        "maximum_depth_error_mm": 2.6626695937004285e-07
+      }
+    },
+    {
+      "vertices": 3438,
+      "triangles": 6872,
+      "edges": 10308,
+      "euler": 2,
+      "volume_mm3": 3194.1182394745524,
+      "shells": 1,
+      "boundary_edges": 0,
+      "z_mm": [
+        -38.0,
+        38.0
+      ],
+      "count": 128,
+      "sector_count": 6,
+      "degrees": 16.875,
+      "stations": 3,
+      "cut_faces_mm2": [
+        319.65600000000023,
+        319.65600000000023
+      ],
+      "measured_mm": [
+        {
+          "z": -38.0,
+          "inner_radius": 52.00000000000001,
+          "wall": 0.6999999999999957,
+          "width": 0.9139999999999998,
+          "rib": 1.6728937450119783,
+          "depth": 4.980000000000004,
+          "floor_chord": 0.9139999999999998
+        },
+        {
+          "z": 0.0,
+          "inner_radius": 40.0,
+          "wall": 0.7000000000000028,
+          "width": 0.9139999999999996,
+          "rib": 1.0838373709816396,
+          "depth": 2.0319999999999965,
+          "floor_chord": 0.9139999999999996
+        },
+        {
+          "z": 38.0,
+          "inner_radius": 54.0,
+          "wall": 0.70000000000001,
+          "width": 0.9139999999999993,
+          "rib": 1.7710693378574465,
+          "depth": 4.979999999999997,
+          "floor_chord": 0.9139999999999993
+        }
+      ],
+      "throat_mm": {
+        "z": 0.0,
+        "inner_radius": 40.0,
+        "wall": 0.7000000000000028,
+        "width": 0.9139999999999996,
+        "rib": 1.0838373709816396,
+        "depth": 2.0319999999999965,
+        "floor_chord": 0.9139999999999996
+      },
+      "end_faces_mm2": [
+        64.43091221170991,
+        67.77671792600519
+      ],
+      "integral_mm3": 3194.127039684332,
+      "relative_error": 2.7551220318500214e-06,
+      "geometry": "8a9917c6ba275eac5672ceb83846cc8726fd3448ef73d51f3951e9edf4a551fd",
+      "file": "redrawn.3mf",
+      "file_sha256": "1e3908d8262faacf82366158a826d88eb9d1ceaf27e1dcd4e5732557fe5adf6a",
+      "nonincident_pairs_after_broadphase": 30986,
+      "nonincident_intersections": 0,
+      "parameter_comparison": {
+        "stations": 41,
+        "maximum_width_error_mm": 1.887379141862766e-15,
+        "maximum_depth_error_mm": 2.736673523351385e-07
+      }
+    }
+  ],
+  "synthetic_intersection_detected": true
+}

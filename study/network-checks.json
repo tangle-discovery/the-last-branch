@@ -1,0 +1,95 @@
+{
+  "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "cases": 524,
+  "maxMassError": 1.0253320442168043e-14,
+  "maxPressureErrorBar": 8.38142000247899e-10,
+  "maxPowerErrorRatio": 1.9952373087051e-11,
+  "maxMouthDelta": 0.0017395194117659774,
+  "maxMassDeltaKgS": 0.00004201492241762139,
+  "maxLossDeltaBar": 0.0012782973995228986,
+  "examples": [
+    {
+      "mask": "ffffffff",
+      "massKgS": 9.13,
+      "nominalLossBar": 83.64404483550936,
+      "actualLossBar": 83.64404483550936,
+      "minShare": 0.9999999596377989,
+      "signedPeakArcKgS": -0.13076822776672836
+    },
+    {
+      "mask": "fffffffe",
+      "massKgS": 9.129999999999999,
+      "nominalLossBar": 83.65253764653269,
+      "actualLossBar": 83.65253764653269,
+      "minShare": 0.9999962671958263,
+      "signedPeakArcKgS": -0.3550540961872949
+    },
+    {
+      "mask": "00010001",
+      "massKgS": 9.130000000000003,
+      "nominalLossBar": 110.57370571103331,
+      "actualLossBar": 110.57370571103331,
+      "minShare": 0.9998369740523395,
+      "signedPeakArcKgS": -2.270606166171036
+    },
+    {
+      "mask": "00000003",
+      "massKgS": 9.028540801204572,
+      "nominalLossBar": 127.82518738005678,
+      "actualLossBar": 125,
+      "minShare": 0.9876071334906744,
+      "signedPeakArcKgS": -4.360918206005476
+    },
+    {
+      "mask": "00000001",
+      "massKgS": 7.3391198472611565,
+      "nominalLossBar": 193.44771694196072,
+      "actualLossBar": 125,
+      "minShare": 0.8028001767923317,
+      "signedPeakArcKgS": -3.659966485423352
+    },
+    {
+      "mask": "80000000",
+      "massKgS": 7.339119847261393,
+      "nominalLossBar": 193.44771694194827,
+      "actualLossBar": 125,
+      "minShare": 0.8028001767923575,
+      "signedPeakArcKgS": -3.65996648542348
+    },
+    {
+      "mask": "55555555",
+      "massKgS": 9.130000000000003,
+      "nominalLossBar": 83.9002187471294,
+      "actualLossBar": 83.9002187471294,
+      "minShare": 0.9999996804199596,
+      "signedPeakArcKgS": 0.27342446784805374
+    },
+    {
+      "mask": "0f0f0f0f",
+      "massKgS": 9.129999999999999,
+      "nominalLossBar": 84.32083393190453,
+      "actualLossBar": 84.32083393190453,
+      "minShare": 0.9999885663203488,
+      "signedPeakArcKgS": -0.7013885244281746
+    },
+    {
+      "mask": "000000ff",
+      "massKgS": 9.13,
+      "nominalLossBar": 90.03742627916418,
+      "actualLossBar": 90.03742627916418,
+      "minShare": 0.9988958995755262,
+      "signedPeakArcKgS": 3.5527793474335256
+    },
+    {
+      "mask": "30030000",
+      "massKgS": 9.13,
+      "nominalLossBar": 94.86879886210555,
+      "actualLossBar": 94.86879886210555,
+      "minShare": 0.9994435526391666,
+      "signedPeakArcKgS": -2.69780573794075
+    }
+  ],
+  "quadraticCases": 308,
+  "maxPeakGridDeltaK": 0.002210319117693871,
+  "coupledCases": 216
+}

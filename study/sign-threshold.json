@@ -1,0 +1,458 @@
+{
+  "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "grain_um": [
+    0.5,
+    3.125
+  ],
+  "K": 0.6,
+  "mouths": 384,
+  "roots": [
+    {
+      "exponent": 0.266,
+      "bracket": [
+        102.30224969124154,
+        102.30234121778166
+      ],
+      "trials": [
+        {
+          "reference_bar": 86,
+          "jacket_multiplier": 0.7805824071395464,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 9.130000000000003,
+          "delta_K": -43.092214261578874
+        },
+        {
+          "reference_bar": 109.99313332993191,
+          "jacket_multiplier": 1.000000178794364,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 7.950329604390958,
+          "delta_K": 37.148983855932784
+        },
+        {
+          "reference_bar": 97.99656666496595,
+          "jacket_multiplier": 0.890291292966955,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.783162468229795,
+          "delta_K": -21.359384701388535
+        },
+        {
+          "reference_bar": 103.99484999744894,
+          "jacket_multiplier": 0.9451457358806594,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.344457588779791,
+          "delta_K": 8.291419805699888
+        },
+        {
+          "reference_bar": 100.99570833120745,
+          "jacket_multiplier": 0.9177185144238071,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 8.557829136892165,
+          "delta_K": -6.442743864697832
+        },
+        {
+          "reference_bar": 102.4952791643282,
+          "jacket_multiplier": 0.9314321251522334,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.449701211157612,
+          "delta_K": 0.9483015258238083
+        },
+        {
+          "reference_bar": 101.74549374776782,
+          "jacket_multiplier": 0.9245753197880203,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.50339659256582,
+          "delta_K": -2.741052268405383
+        },
+        {
+          "reference_bar": 102.12038645604801,
+          "jacket_multiplier": 0.9280037224701269,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.476457390537554,
+          "delta_K": -0.8947791622349541
+        },
+        {
+          "reference_bar": 102.3078328101881,
+          "jacket_multiplier": 0.9297179238111802,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.463056502162168,
+          "delta_K": 0.027166818322484687
+        },
+        {
+          "reference_bar": 102.21410963311806,
+          "jacket_multiplier": 0.9288608231406534,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.469751236790483,
+          "delta_K": -0.4337055786240853
+        },
+        {
+          "reference_bar": 102.26097122165308,
+          "jacket_multiplier": 0.9292893734759169,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.46640244332281,
+          "delta_K": -0.20324412939271497
+        },
+        {
+          "reference_bar": 102.28440201592059,
+          "jacket_multiplier": 0.9295036486435484,
+          "polished_kg_s": 9.130000000000004,
+          "comparison_kg_s": 8.464729116358626,
+          "delta_K": -0.08803233008211464
+        },
+        {
+          "reference_bar": 102.29611741305435,
+          "jacket_multiplier": 0.9296107862273644,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.46389272018374,
+          "delta_K": -0.030431172923499616
+        },
+        {
+          "reference_bar": 102.30197511162123,
+          "jacket_multiplier": 0.9296643550192721,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.4634745889062,
+          "delta_K": -0.0016317813626756106
+        },
+        {
+          "reference_bar": 102.30490396090467,
+          "jacket_multiplier": 0.9296911394152262,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 8.4632655399678,
+          "delta_K": 0.012767617489316763
+        },
+        {
+          "reference_bar": 102.30343953626294,
+          "jacket_multiplier": 0.9296777472172493,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.46337006304537,
+          "delta_K": 0.005567942812831461
+        },
+        {
+          "reference_bar": 102.30270732394209,
+          "jacket_multiplier": 0.9296710511182606,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.463422325627873,
+          "delta_K": 0.0019680869122566946
+        },
+        {
+          "reference_bar": 102.30234121778166,
+          "jacket_multiplier": 0.9296677030687664,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.463448457180057,
+          "delta_K": 0.00016815432104522188
+        },
+        {
+          "reference_bar": 102.30215816470144,
+          "jacket_multiplier": 0.9296660290440194,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.463461523021383,
+          "delta_K": -0.0007318131338251987
+        },
+        {
+          "reference_bar": 102.30224969124154,
+          "jacket_multiplier": 0.9296668660563928,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.46345499009529,
+          "delta_K": -0.00028182930941511586
+        }
+      ]
+    },
+    {
+      "exponent": 0.4092585190571006,
+      "bracket": [
+        106.78329756836303,
+        106.78338909490313
+      ],
+      "trials": [
+        {
+          "reference_bar": 86,
+          "jacket_multiplier": 0.7805824071395464,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 9.130000000000003,
+          "delta_K": -61.86636456537667
+        },
+        {
+          "reference_bar": 109.99313332993191,
+          "jacket_multiplier": 1.000000178794364,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 7.950329604390958,
+          "delta_K": 14.650727903996312
+        },
+        {
+          "reference_bar": 97.99656666496595,
+          "jacket_multiplier": 0.890291292966955,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.783162468229795,
+          "delta_K": -41.17340934758795
+        },
+        {
+          "reference_bar": 103.99484999744894,
+          "jacket_multiplier": 0.9451457358806594,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.344457588779791,
+          "delta_K": -12.905453206998573
+        },
+        {
+          "reference_bar": 106.99399166369042,
+          "jacket_multiplier": 0.9725729573375116,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.142214246171754,
+          "delta_K": 0.9685054442386445
+        },
+        {
+          "reference_bar": 105.49442083056968,
+          "jacket_multiplier": 0.9588593466090856,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 8.241991773784095,
+          "delta_K": -5.944780114125251
+        },
+        {
+          "reference_bar": 106.24420624713005,
+          "jacket_multiplier": 0.9657161519732985,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.191775118642447,
+          "delta_K": -2.4825576718606044
+        },
+        {
+          "reference_bar": 106.61909895541024,
+          "jacket_multiplier": 0.9691445546554053,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.166913460188338,
+          "delta_K": -0.7556211007322418
+        },
+        {
+          "reference_bar": 106.80654530955033,
+          "jacket_multiplier": 0.9708587559964583,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 8.154543618792593,
+          "delta_K": 0.10679915872060519
+        },
+        {
+          "reference_bar": 106.71282213248028,
+          "jacket_multiplier": 0.970001655325932,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.160723472007085,
+          "delta_K": -0.3243224347488649
+        },
+        {
+          "reference_bar": 106.7596837210153,
+          "jacket_multiplier": 0.970430205661195,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.157632279640408,
+          "delta_K": -0.10873941475210813
+        },
+        {
+          "reference_bar": 106.78311451528282,
+          "jacket_multiplier": 0.9706444808288268,
+          "polished_kg_s": 9.130000000000004,
+          "comparison_kg_s": 8.15608763291551,
+          "delta_K": -0.0009645610841744201
+        },
+        {
+          "reference_bar": 106.79482991241657,
+          "jacket_multiplier": 0.9707516184126427,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.155315546796167,
+          "delta_K": 0.0529186919386575
+        },
+        {
+          "reference_bar": 106.78897221384969,
+          "jacket_multiplier": 0.9706980496207348,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.155701570089201,
+          "delta_K": 0.025977413533837534
+        },
+        {
+          "reference_bar": 106.78604336456625,
+          "jacket_multiplier": 0.9706712652247809,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.155894596560422,
+          "delta_K": 0.012506513229709526
+        },
+        {
+          "reference_bar": 106.78457893992453,
+          "jacket_multiplier": 0.9706578730268036,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 8.15599111350246,
+          "delta_K": 0.005770997821173296
+        },
+        {
+          "reference_bar": 106.78384672760367,
+          "jacket_multiplier": 0.970651176927815,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.156039372900098,
+          "delta_K": 0.0024032238052313915
+        },
+        {
+          "reference_bar": 106.78348062144325,
+          "jacket_multiplier": 0.9706478288783211,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.15606350283059,
+          "delta_K": 0.0007193327198820043
+        },
+        {
+          "reference_bar": 106.78329756836303,
+          "jacket_multiplier": 0.9706461548535739,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.156075567853746,
+          "delta_K": -0.00012261384290468413
+        },
+        {
+          "reference_bar": 106.78338909490313,
+          "jacket_multiplier": 0.9706469918659473,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.15606953533734,
+          "delta_K": 0.0002983595231853542
+        }
+      ]
+    },
+    {
+      "exponent": 0.487,
+      "bracket": [
+        109.15749601875073,
+        109.15758754529085
+      ],
+      "trials": [
+        {
+          "reference_bar": 86,
+          "jacket_multiplier": 0.7805824071395464,
+          "polished_kg_s": 9.129999999999997,
+          "comparison_kg_s": 9.130000000000003,
+          "delta_K": -70.93194365570525
+        },
+        {
+          "reference_bar": 109.99313332993191,
+          "jacket_multiplier": 1.000000178794364,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 7.950329604390958,
+          "delta_K": 3.7022216315738206
+        },
+        {
+          "reference_bar": 97.99656666496595,
+          "jacket_multiplier": 0.890291292966955,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.783162468229795,
+          "delta_K": -50.7646020200707
+        },
+        {
+          "reference_bar": 103.99484999744894,
+          "jacket_multiplier": 0.9451457358806594,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.344457588779791,
+          "delta_K": -23.19573883197654
+        },
+        {
+          "reference_bar": 106.99399166369042,
+          "jacket_multiplier": 0.9725729573375116,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.142214246171754,
+          "delta_K": -9.656202634555484
+        },
+        {
+          "reference_bar": 108.49356249681117,
+          "jacket_multiplier": 0.986286568065938,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.045019149698904,
+          "delta_K": -2.952855868134293
+        },
+        {
+          "reference_bar": 109.24334791337154,
+          "jacket_multiplier": 0.9931433734301507,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 7.997366891926815,
+          "delta_K": 0.3807509438981924
+        },
+        {
+          "reference_bar": 108.86845520509135,
+          "jacket_multiplier": 0.9897149707480442,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.021115179755036,
+          "delta_K": -1.2844823334773992
+        },
+        {
+          "reference_bar": 109.05590155923144,
+          "jacket_multiplier": 0.9914291720890978,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.00922164519011,
+          "delta_K": -0.45146850798050764
+        },
+        {
+          "reference_bar": 109.14962473630149,
+          "jacket_multiplier": 0.9922862727596241,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.003289429582285,
+          "delta_K": -0.03525891087178934
+        },
+        {
+          "reference_bar": 109.19648632483651,
+          "jacket_multiplier": 0.9927148230948873,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.00032695209537,
+          "delta_K": 0.1727710556567672
+        },
+        {
+          "reference_bar": 109.173055530569,
+          "jacket_multiplier": 0.9925005479272558,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.001807888538472,
+          "delta_K": 0.06876232328022525
+        },
+        {
+          "reference_bar": 109.16134013343525,
+          "jacket_multiplier": 0.9923934103434399,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.002548583468347,
+          "delta_K": 0.016753267811736805
+        },
+        {
+          "reference_bar": 109.15548243486836,
+          "jacket_multiplier": 0.9923398415515321,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.002918987625181,
+          "delta_K": -0.009252431267213979
+        },
+        {
+          "reference_bar": 109.15841128415181,
+          "jacket_multiplier": 0.9923666259474863,
+          "polished_kg_s": 9.13,
+          "comparison_kg_s": 8.00273378082199,
+          "delta_K": 0.0037505158559270058
+        },
+        {
+          "reference_bar": 109.15694685951009,
+          "jacket_multiplier": 0.9923532337495088,
+          "polished_kg_s": 9.129999999999995,
+          "comparison_kg_s": 8.002826383042363,
+          "delta_K": -0.0027509333124271507
+        },
+        {
+          "reference_bar": 109.15767907183096,
+          "jacket_multiplier": 0.9923599298484976,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.002780081636873,
+          "delta_K": 0.0004997973701392766
+        },
+        {
+          "reference_bar": 109.15731296567051,
+          "jacket_multiplier": 0.9923565817990032,
+          "polished_kg_s": 9.130000000000003,
+          "comparison_kg_s": 8.002803232265792,
+          "delta_K": -0.0011255664464897563
+        },
+        {
+          "reference_bar": 109.15749601875073,
+          "jacket_multiplier": 0.9923582558237505,
+          "polished_kg_s": 9.130000000000004,
+          "comparison_kg_s": 8.002791656932883,
+          "delta_K": -0.0003128841567558993
+        },
+        {
+          "reference_bar": 109.15758754529085,
+          "jacket_multiplier": 0.9923590928361242,
+          "polished_kg_s": 9.129999999999999,
+          "comparison_kg_s": 8.002785869280267,
+          "delta_K": 0.00009345670196125866
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "gate": 1,
+    "status": "met for reduced model",
+    "value": "Three grids. MMS orders 2.0021, 2.0006. Smooth correlation maximum 1.896%. Mass 1.0254e-14. Thermal energy below 6.69e-10.",
+    "numerical_error": "Finest GCI below 0.041% of wall rise",
+    "command": "cd source && python thermal.py all && node check-network.js",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "verification.json": "0df9021d29a30e3f1671e54dfcf0e75176c0a27ab54805d67bb5a8489d0283c4",
+      "thermal-checks.json": "5d69de993761b45aa55a8e9e8b42032884b3720a75c932abd727503642c3709d",
+      "network-checks.json": "96fface84686fdf6beef22e3140c44df7e9e7f4673e73ee1ed61417c637bd33e",
+      "source/thermal.py": "c8a7792620517b042f7ce2f2e1ea0c0adb752f0a1df2161dbe84b0c07af6f780"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "thermal and network agents",
+    "checker": "lead and numerical self-checks"
+  },
+  {
+    "gate": 2,
+    "status": "met for tested pairs at fixed shares",
+    "value": "Matched section meshes. See post for prior decisions.",
+    "numerical_error": "Finest paired index below 0.061 K. Grid span below 0.29 K for polished cuts.",
+    "command": "cd source && python thermal.py checks",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "thermal-checks.json": "5d69de993761b45aa55a8e9e8b42032884b3720a75c932abd727503642c3709d",
+      "predictions.md": "846ca68101b82bfa7b7f119c74713670090dfd890fb177f2c0823e1ae8f40f96",
+      "post.md": "847e58c15c1ea62fc019850198b00ad96890dc584c9b207b4cdc16acf171e0ba",
+      "breaking.csv": "d9098a86455f1e62d6c1e63e3c53839c7477f383b83c9c3cd80c33e6996f7d85",
+      "display-check.json": "0bdc97c0fc80c27d963d2e7101cb1a2751465bb50c2e2f303477b8b9e172a295",
+      "curves.svg": "0abbcaeba95621849d3b764d316a10d99121c26569f88ecd41d41300583f580e",
+      "contrast-check.json": "61d63083cbe6b702c58f976e86e74e75ddf0fc098eb235fb6850294f3aa1aeee",
+      "contrast.csv": "ddaa685aa5127e89725bbd9b8787b2990d36adfb32a7a05137485a44c620d38a",
+      "sign-threshold.json": "6a37e175d215c7221ed548d3d98d338a5c2d3eb5ed5d52ebb14122a174358092",
+      "source/contrast-test.js": "6479f6753d079ab9553e7c7e986397350dbd0c151fef193e6e6018467bfe5f9b",
+      "source/contrast-check.py": "5fbcdcf7732ebbd38e685895e6258b8600b5ebcc3d4ac9429295bc25da2944d7",
+      "source/contrasts.js": "e2403883cc3d57ba8f6caeaedb24d63886d1121315e81f4d008559bdf7be7e07"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "thermal agent",
+    "checker": "lead"
+  },
+  {
+    "gate": 3,
+    "status": "failed",
+    "value": "0 complete passes out of 5. Public conditional rules preceded opening. Haynes input gaps preclude score.",
+    "numerical_error": "156 ledger points including unscored rows. Reading uncertainty varies by source.",
+    "command": "python source/blind.py && python source/score.py",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "frozen.md": "77b924a6cb7d808ad25d40073cd93a76335a450279ed50fc75f73d2ee630584a",
+      "prediction-hash.md": "2c8807559322c274bf57d611cc9180f69aebccd6a673e72adeee66ab09bb8682",
+      "blind-predictions.csv": "6e1232ee9010626c3337944de4a506e3825481365af175cbcf97e8a1dcb9e0b4",
+      "misses.csv": "721aa7b8547af3d960357f7134adbd8e3e06aa7c94d1adc5d0eed5e8431a9760",
+      "probes.csv": "278a5b64f96884599bea054429e120d1729ccd80df5689215ba8ee67b49dd353"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead",
+    "checker": "independent keeper agent for source access and transcription, lead for scoring"
+  },
+  {
+    "gate": 4,
+    "status": "partial",
+    "value": "Strong jet 32.599 versus 21.892 bar. Added final resistance stress factor 1.85.",
+    "numerical_error": "+48.9%. No converged three-grid SST or split envelope.",
+    "command": "bash source/sector/audit.sh",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "sector.md": "8627026acf1244b2ddacd0e59f68610add28bda6234e75b04c7c83214567afd5",
+      "source/sector/deck.py": "e228e047102735d511ffb02c936cdb564e32d5541f82c29eec04af26d04d01e2",
+      "source/sector/measure.py": "d5034bed92b9350a75eb0b27f4b3bd8493025502000376c4d6bca08d05516466",
+      "source/sector/cuts.js": "374c922dec9cd88626691277508da214234c2c8bc0fa90014b37bcd01f364080",
+      "source/network.js": "7e11820780cdc184852f56512fe55e6382bed05c169acb8e96cb84dd238f38f9",
+      "breaking.csv": "d9098a86455f1e62d6c1e63e3c53839c7477f383b83c9c3cd80c33e6996f7d85"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "sectorflow agent",
+    "checker": "lead"
+  },
+  {
+    "gate": 5,
+    "status": "partial",
+    "value": "Exploratory 888.08 K at 104.49 bar, 151.45 K cooler. Documented square family misses by 71 K in the wrong direction.",
+    "numerical_error": "Peak grid index 0.2752 K, no validation of recombined profile.",
+    "command": "cd source && python search.py && python power.py && python promote.py",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "power.csv": "b2ce61b7113e292af50494ba9e30956689f3b81ac8e6f15faa9218f9718ed4f7",
+      "crossover.json": "4b545b4acc2d78b95d4798c3c798cb758a33d9240cdfc82b5f53af1b0b57f7e4",
+      "redraw.csv": "b543809b450d30c5815e99f847aaad346e7a835ad3792ac6064a2e4f99b0b202",
+      "redrawn.json": "220acf802e8d168cfea89a6a4e71b31644ae904cc0e4e263629a868837eb05d1",
+      "redraw-checks.json": "ac5b3b92ffab061bb1b40b0729fd9e566acb0bfc20da5b9a66295078fa12479d",
+      "search.md": "fddbb65d402dea96adc151d8ece9db28ab43fed1acee5fdc70b85b1f5eb16a46"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead",
+    "checker": "independent agent review of evidence, no independent design solve"
+  },
+  {
+    "gate": 6,
+    "status": "explained discrepancy",
+    "value": "989.9 K and 108.62 bar versus 1088.0 K and 109.35 bar. Removing the independent heat enhancement raises its peak by 157 K.",
+    "numerical_error": "98 K peak difference, 0.67% loss difference.",
+    "command": "cd source && python second.py geometry.json --grid --splits",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "second.md": "1821c996815e3a7a2a682c3753deb2d3dc02b0c6475832a7cd737f43791d14e7",
+      "source/second.py": "c23346b4acc04edcb6d3814d7f28716b628ed7bf95ee57fb58d75e0b9ec0e23b",
+      "table.json": "31c16c172a2db4dc97d92e25e07099ef7bd2fbe37891b55fc16f182e30aa3bbf"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "independent second agent",
+    "checker": "lead"
+  },
+  {
+    "gate": 7,
+    "status": "met against reduced equations",
+    "value": "48 training, 12 test including 4 corners. Range flags in page and tables.",
+    "numerical_error": "1.377 K, 0.003684% maximum loss error",
+    "command": "node source/thermal-test.js",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "thermal-design.json": "f7d5703d5fb6973b1203fcb9d7ca371be32e9aa1e20383b7ad8e366b4f9cb81a",
+      "thermal-map.json": "c34ae5929b711319c153a94a7ed3e60d0877bce40e70f3ee02d8c748f2590be1",
+      "thermal-scores.json": "504a6c7664a44620d700dcb9bfa1dad2433c74417e12ae0e1b8f71d6e0245410",
+      "source/thermal-map.js": "bd0dd05e9fece2939ee94ee759aec0ea911049d6fff6f6726fa81592a3ff0dd5"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "thermal agent",
+    "checker": "held-out script and lead"
+  },
+  {
+    "gate": 8,
+    "status": "partial",
+    "value": "Three watertight cut strips. 40/40 inner radii on second reconstruction, 3/40 initially. Full assembly unverified.",
+    "numerical_error": "0.156 mm max on resampled contour, 2.842 mm originally",
+    "command": "cd source && python reconstruct.py && python sectors.py && python compare-sector.py ../review/engine.npz",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "solids.json": "01bdd386083859cc3cbea81263e6bdd8f4fed6962f40cf0485207921d45a569d",
+      "reconstructed.json": "7763005e684034558045cb56362e470951b9dd9c9731f8ca2dc3730d9d286054",
+      "posted.3mf": "b8708fc5d90c4a5595ebfa76a5940214a1595b18596974fcb4e1597360821dcc",
+      "reconstructed.3mf": "cb61121dbf2cb42447d005f1fb4bc6d20f6e2ba6c4171fe501f623bd4f8d7c32",
+      "redrawn.3mf": "1e3908d8262faacf82366158a826d88eb9d1ceaf27e1dcd4e5732557fe5adf6a",
+      "parent-comparison.json": "e4c88547b6f58a69db6c911540cc2743309df6b9aa70025e3a0da8af7d4d57f0"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead and solid agent",
+    "checker": "ray and intersection checks, lead"
+  },
+  {
+    "gate": 9,
+    "status": "partial",
+    "value": "Internal edit produced changed cuts, table and page. Fresh dependencies and stills tested in stages. No uninterrupted or independent clean rebuild. Sector omitted from replay.",
+    "numerical_error": "not on file",
+    "command": "SST=1 bash rebuild.sh",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "rebuild.sh": "18e69c831535516153672af1b4af4c2ea0acc324bf36a8e5cefe2417bf9dd61c",
+      "repeat.json": "85d8fe5bdd14e288bfdb877c277fba633b32d3e7c6fb667b24718188fbf4db6a",
+      "source/review/edit.md": "299922e544485f0380213d7a6c7297c14f84fe897bbf70b7629b87f129ba254d",
+      "source/geometry.json": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+      "source/build.py": "9f3879d05ce1309cde9db0cd6b8de451b211f858b0f76eaca0785d760e6a16eb",
+      "source/assembly.json": "471a7ad4247d5a0f0dd95815221e3144f00217ec9aafd344ed2f6e452e113694"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead",
+    "checker": "internal repeat only"
+  },
+  {
+    "gate": 10,
+    "status": "unverified",
+    "value": "Software Chromium roughly 2 to 4.5 fps across runs. No hardware or latency pass.",
+    "numerical_error": "8-frame timing only",
+    "command": "python source/review/keyboard.py",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "testing.md": "ef31ba0eabfaf2cffc7135a067c7f213f03e59c1dd87551250ac9431aeb66d9f",
+      "index.html": "55811da272c347a7dd11858b1b31a00752002afad058c343f8707e60bbb1eaa2",
+      "source/review/keyboard.py": "b19e1cc5d6e4c96db9037c3dc881d63a36d23901659c03e776e28ff0cfe4f224",
+      "source/review/contrast.py": "100b9bebaa27b53654ff8e73b9b1e900e3af11202379e45bb23f08a595a65d2e"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead",
+    "checker": "agent play tests"
+  },
+  {
+    "gate": 11,
+    "status": "failed",
+    "value": "First panel four of ten met the timed surprise and later actions. Second panel one of ten clearly documented all steps.",
+    "numerical_error": "Agent cohort only. No human confidence interval.",
+    "command": "Read testing.md and source/review",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "testing.md": "ef31ba0eabfaf2cffc7135a067c7f213f03e59c1dd87551250ac9431aeb66d9f",
+      "source/review/newreader.md": "67cc34012395b40ca2984eee08e28622709978e38d4cb5e86791de0d328c7729",
+      "source/review/visitor0.md": "d730e752498e70f50ff3968f590563b346e1c8ef83528ff129d81e8d7874ff1a",
+      "source/review/visitor1.md": "75ff833d897aa60f2fe32bdb686b568fc2bb3b8ac844ba15abc78a67f260af1e",
+      "source/review/visitor2.md": "b9f01caece9199a2291f3ebe0c123f7376cf3db7ca14552b2fdd341fe64ff615",
+      "source/review/visitor3.md": "2d9457fcd22fe46c5c5485cd184a3e9b04b517c44d6ec99523e9b067f9ba75be",
+      "source/review/visitor4.md": "523ad413cbca846af5d5ff35da46b2fe7bebf1b3966f4b31d6b9e9532c65bff0",
+      "source/review/visitor5.md": "9eaf788d64f3f06db3b1e3a52b7c5ece07e94c99ae0a096563765db62c4b2814",
+      "source/review/visitor6.md": "de718b24fa85be48c428f6044c15d134e4e0b075fbdd2ccf86141986b19c38c8",
+      "source/review/visitor7.md": "98981a6ef66db810764b2100cea02fc4d51e2724010544120a673364e19e3da2",
+      "source/review/visitor8.md": "ff45ccb3c8e4c8bd7c78a64e9a68826e505fda37a65694842be94a57d3480668",
+      "source/review/visitor9.md": "7049871ddfa82b0526cc354652289586be9e5653085e52456ba7667976727f04"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "lead",
+    "checker": "Two groups of ten agent testers and follow-up agents"
+  },
+  {
+    "gate": 12,
+    "status": "failed",
+    "value": "The independent agents recognised the engine and the close rendering. No comparable nickel micrograph test.",
+    "numerical_error": "No inference from one close-up judge",
+    "command": "Read source/review/photo.md",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+    "hashes": {
+      "one.png": "2497d6827316ca8eeef64666945fad83ca630b9fbdac3cb3203c6a3472df7da2",
+      "groove.png": "a12be7a8f6faf61389d4c1443c72f2e8f014a64330f98b9937e0d68be3594bd5",
+      "source/review/photo.md": "52ee0988a47f2b52f0c872cf3ad69cc7827aca738fcdf15c102e1efa8e5dbf73",
+      "testing.md": "ef31ba0eabfaf2cffc7135a067c7f213f03e59c1dd87551250ac9431aeb66d9f"
+    },
+    "commit": "d371561ca9b89a0045f076185ecada3f4c4f8e27",
+    "maker": "look agent",
+    "checker": "independent image-only agent judges"
+  }
+]

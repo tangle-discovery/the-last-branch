@@ -1,0 +1,53 @@
+what,where,engine_as_drawn,same_grooves_deepened,redrawn_groove,unit,where_the_number_comes_from,file_in_study
+branch bore,1 pipe side by side,42,42,42,mm,given with the task,source/geometry.json
+branch bore,2 pipes side by side,33.3,33.3,33.3,mm,given with the task,source/geometry.json
+branch bore,4 pipes side by side,26.5,26.5,26.5,mm,given with the task,source/geometry.json
+branch bore,8 pipes side by side,21,21,21,mm,given with the task,source/geometry.json
+branch bore,16 pipes side by side,16.7,16.7,16.7,mm,given with the task,source/geometry.json
+branch bore,32 pipes side by side,13.2,13.2,13.2,mm,given with the task,source/geometry.json
+height of the fork,from 1 to 2 pipes,38,38,38,mm from the throat,given with the task,source/geometry.json
+height of the fork,from 2 to 4 pipes,146,146,146,mm from the throat,given with the task,source/geometry.json
+height of the fork,from 4 to 8 pipes,236,236,236,mm from the throat,given with the task,source/geometry.json
+height of the fork,from 8 to 16 pipes,314,314,314,mm from the throat,given with the task,source/geometry.json
+height of the fork,from 16 to 32 pipes,386,386,386,mm from the throat,given with the task,source/geometry.json
+lip of the bell,end of the bell,450,450,450,mm from the throat,given with the task,source/geometry.json
+ring bore,one ring under the lip,17.2,17.2,17.2,mm,given with the task,source/geometry.json
+slot between ring and grooves,under the lip,10,10,10,mm,given with the task,source/geometry.json
+inner radius of the copper,z = 450 mm,200,200,200,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = 450 mm,384,384,512,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = 450 mm,2.9,4.5568,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = 450 mm,1.984,1.984,1.549,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = 155 mm,112,112,112,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = 155 mm,192,192,256,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = 155 mm,2.35,3.6926,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = 155 mm,2.388,2.388,1.852,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = 38 mm,54,54,54,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = 38 mm,96,96,128,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = 38 mm,2,3.1426,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = 38 mm,2.28,2.28,1.771,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = 0 mm,40,40,40,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = 0 mm,96,96,128,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = 0 mm,1.95,3.0641,2.032,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = 0 mm,1.364,1.364,1.084,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = -38 mm,52,52,52,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = -38 mm,96,96,128,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = -38 mm,2,3.1426,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = -38 mm,2.149,2.149,1.673,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = -95 mm,68,68,68,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = -95 mm,192,192,256,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = -95 mm,2.2,3.4569,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = -95 mm,0.948,0.948,0.772,mm,computed from the rows above,source/geometry.json; redrawn.json
+inner radius of the copper,z = -210 mm,68,68,68,mm,"some radii given, the profile between them guessed",source/geometry.json
+number of grooves,z = -210 mm,192,192,256,,given; where the number changes is guessed,source/geometry.json; redrawn.json
+groove depth,z = -210 mm,2.2,3.4569,4.98,mm,in between guessed; redrawn: chosen by search,source/geometry.json; redrawn.json
+"rib between two grooves, at the floor",z = -210 mm,0.948,0.948,0.772,mm,computed from the rows above,source/geometry.json; redrawn.json
+"groove width, along the floor",everywhere,1.3,1.3,0.914,mm,given; redrawn: chosen by search,source/geometry.json; redrawn.json
+copper between gas and groove,everywhere,0.7,0.7,0.7,mm,given with the task,source/geometry.json
+methane through the whole ring,design point,9.13,9.13,9.13,kg/s,given with the task,source/geometry.json
+pressure where the branches begin,design point,433,433,433,bar,given with the task,source/geometry.json
+lowest pressure allowed at the end,design point,308,308,308,bar,given with the task,source/geometry.json
+methane temperature at the start,design point,136,136,136,K,given with the task,source/geometry.json
+heat into the copper at the throat,design point,112,112,112,MW/m2,given with the task,source/geometry.json
+hottest copper allowed,design point,1000,1000,1000,K,given with the task,source/geometry.json
+hottest copper in Engine Teams' estimate,design point,968,968,968,K,given with the task,source/geometry.json
+pressure lost in Engine Teams' estimate,design point,86,86,86,bar,given with the task,source/geometry.json

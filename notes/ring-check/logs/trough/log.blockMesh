@@ -1,0 +1,78 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh -case trough
+Date   : Dec 26 2026
+Time   : 11:40:34
+Host   : (taken out)
+PID    : (taken out)
+I/O    : uncollated
+Case   : (taken out)
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list...
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00490676743274 .. 0.00490676743274
+        k : 0.0166666666667 .. 0.0166666666667
+
+
+There are no merge patch pairs
+
+Detected cyclic patches; ordering boundary faces
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (0.0461939766256 0 0) (0.07 0.0267878402656 0.4)
+  nPoints: 1125
+  nCells: 768
+  nFaces: 2624
+  nInternalFaces: 1984
+----------------
+Patches
+----------------
+  patch 0 (start: 1984 size: 192) name: walls
+  patch 1 (start: 2176 size: 32) name: inlet
+  patch 2 (start: 2208 size: 32) name: out0
+  patch 3 (start: 2240 size: 192) name: left
+  patch 4 (start: 2432 size: 192) name: right
+
+End
+

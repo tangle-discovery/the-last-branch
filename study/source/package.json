@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"python build.py"},"dependencies":{"esbuild":"0.25.11","three":"0.180.0"}}

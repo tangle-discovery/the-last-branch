@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ch4_in",
+    "kind": "fluid",
+    "side": "in",
+    "frame": {
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "axis": "z from throat to lip",
+      "ring_phase": "0 at indexed mouth 0, increasing with mouth number",
+      "units": "SI",
+      "location": "source boundary, no surveyed point"
+    },
+    "ranges": {
+      "pressure_Pa": [
+        43300000,
+        43300000
+      ],
+      "temperature_K": [
+        136,
+        136
+      ],
+      "mass_kg_s": [
+        0,
+        9.13
+      ]
+    },
+    "uncertainty": "Specified inputs. No measurement tolerance supplied.",
+    "origin": "Commission and measured parent landmarks. Intermediate profile assumed.",
+    "test": "network-checks.json",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b"
+  },
+  {
+    "id": "ring_feed",
+    "kind": "fluid",
+    "side": "internal",
+    "frame": {
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "axis": "z from throat to lip",
+      "ring_phase": "0 at indexed mouth 0, increasing with mouth number",
+      "units": "SI",
+      "location": {
+        "z_m": 0.45,
+        "radius_m": 0.21,
+        "count": 32
+      }
+    },
+    "ranges": {
+      "sum_mass_kg_s": [
+        0,
+        9.13
+      ],
+      "bore_m": [
+        0.0132,
+        0.0132
+      ]
+    },
+    "uncertainty": "Fork coefficient 0.3 to 1 or final resistance multiplied by 1.85. Angular convention assumed.",
+    "origin": "Commission and measured parent landmarks. Intermediate profile assumed. Radius offset 0.010 m guessed.",
+    "test": "sector.md",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b"
+  },
+  {
+    "id": "ch4_out",
+    "kind": "fluid",
+    "side": "out",
+    "frame": {
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "axis": "z from throat to lip",
+      "ring_phase": "0 at indexed mouth 0, increasing with mouth number",
+      "units": "SI",
+      "location": {
+        "z_m": -0.21
+      }
+    },
+    "ranges": {
+      "minimum_pressure_Pa": [
+        30800000,
+        30800000
+      ],
+      "sum_mass_kg_s": [
+        0,
+        9.13
+      ]
+    },
+    "uncertainty": "Lower pressure requirement only. Flag methane properties above 625 K.",
+    "origin": "Commission and measured parent landmarks. Intermediate profile assumed.",
+    "test": "fixed-skin.csv",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b"
+  },
+  {
+    "id": "cooled_strip",
+    "kind": "map",
+    "side": "both",
+    "frame": {
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "axis": "z from throat to lip",
+      "ring_phase": "0 at indexed mouth 0, increasing with mouth number",
+      "units": "SI",
+      "location": "periodic pitch, section coordinates in SI"
+    },
+    "ranges": {
+      "mass_fraction_of_nominal": [
+        0.5,
+        1.05
+      ],
+      "ks_m": [
+        5e-07,
+        5e-05
+      ],
+      "depth_factor": [
+        0.8,
+        1.8
+      ],
+      "flux_throat_W_m2": [
+        89600000,
+        134400000
+      ]
+    },
+    "uncertainty": "Held-out interpolation only. Exponent 0.266 to 0.487 is a sensitivity.",
+    "origin": "source/thermal.md",
+    "test": "thermal-scores.json",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b"
+  },
+  {
+    "id": "network_solver",
+    "kind": "map",
+    "side": "both",
+    "frame": {
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "axis": "z from throat to lip",
+      "ring_phase": "0 at indexed mouth 0, increasing with mouth number",
+      "units": "SI",
+      "location": "32 terminal paths and 384 annular sites"
+    },
+    "ranges": {
+      "mask_unsigned": [
+        1,
+        4294967295
+      ],
+      "available_Pa": [
+        12500000,
+        12500000
+      ],
+      "ks_m": [
+        5e-07,
+        5e-05
+      ]
+    },
+    "uncertainty": "Steady incompressible feed. Pressure law and cut losses unvalidated.",
+    "origin": "source/network.md",
+    "test": "network-checks.json",
+    "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b"
+  }
+]

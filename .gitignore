@@ -1,0 +1,6 @@
+.env/
+node_modules/
+study/review/
+/again/
+__pycache__/
+.DS_Store

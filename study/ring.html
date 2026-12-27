@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>The ring beneath the tree</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f13;color:#fbf0e1;font:16px/1.45 system-ui;min-height:100svh;display:grid;align-items:center}main{width:min(1250px,100%);padding:3vw;display:grid;grid-template-columns:3fr 2fr;align-items:center;margin:auto}article{padding:0 3vw}#caption{min-height:6em}a{color:#c4d9db;text-underline-offset:4px}small{color:#aabcc1}h1{font:normal clamp(40px,5vw,82px)/.99 Georgia,serif;letter-spacing:-.04em;margin:.6em 0 .4em}p{max-width:34em}strong{color:#f2b77c}button{background:none;color:#e6f9fb;border:1px solid #507779;border-radius:3em;padding:10px 22px;font:inherit;cursor:pointer;margin:1em 0}svg{width:100%;touch-action:none;user-select:none;cursor:crosshair;outline:none}svg:focus-visible #mark{stroke:white}text{text-anchor:middle;fill:#acf8f9;font:15px monospace;letter-spacing:1px}#count{font:80px Georgia;fill:#fff2d8}#reach{fill:#ffb471}
+@media(max-width:760px){main{display:flex;flex-direction:column;padding:0 4vw 24px}article{display:contents}article small:first-child{order:-3;margin:14px auto}h1{order:-2;margin:0;font-size:34px}p,button{margin:.5em 0}svg{width:min(100%,55svh)}strong{order:-1;margin-top:12px}}
+body.poster main{width:100%;padding:0;display:block}body.poster article,body.poster text{display:none}body.poster svg{width:100%;margin:-23% auto;transform:rotate(-17deg)}
+</style>
+<main>
+<article>
+<small>After <a href="https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26">Most engines are bolted together</a> by Engine Teams</small>
+<h1>The ring beneath the tree</h1>
+<strong>Sweep across the blue branches to break them.</strong>
+<p id=caption>Each branch meets a shared ring before the copper grooves begin. Follow the blue all the way round.</p>
+<button onclick="active.fill(true);paint()">Grow them back</button>
+<small style="display:block">Geometry only · Arrow keys to move, space to toggle. Counts from the supplied measurements of the linked model. Spacing is schematic.</small>
+</article>
+<svg viewBox="-322 -322 644 644" id="ring" role="application" aria-label="Cut feeds around the ring. Arrow keys move. Space toggles." tabindex="0" style="grid-row:1;grid-column:1">
+<defs>
+<radialGradient id="c"><stop offset="0.73" stop-color="#6d3824"/><stop offset=".8" stop-color="#e98c54"/><stop offset=".88" stop-color="#ffd9ac"/><stop offset="1" stop-color="#914020"/></radialGradient>
+<linearGradient id="steel" x2=".75" y2=".8"><stop stop-color="#4a5760"/><stop offset=".3" stop-color="#fbf8ed"/><stop offset=".55" stop-color="#49515a"/><stop offset="1" stop-color="#afac9f"/></linearGradient>
+</defs>
+<g fill="none">
+<g id="grooves" stroke="url(#c)"></g>
+<circle r="180" stroke="url(#c)" stroke-width="52" />
+<g id="ribs" stroke="#271915" stroke-width="1.55"></g>
+<g id="feeds"></g>
+<circle r="217" stroke="url(#steel)" stroke-width="21"/>
+<circle r="217" stroke="#0d2024" stroke-width="13"/>
+<circle id="link" r="217" stroke="#89e4e7" stroke-width="7"/>
+<path id="mark" d="M-9 -314L0 -307L9 -314" stroke-width="3"/>
+</g>
+<text id="count" y="-9"></text><text id="label" y="23">BRANCHES LEFT</text><text id="reach" y="64"></text>
+</svg></main>
+<script>
+const feedsN=32, slotsN=384, active=Array(feedsN).fill(true), get=id=>document.getElementById(id), ring=get('ring')
+let pos=0, down=false, value=false
+get('ribs').innerHTML=Array.from({length:slotsN},(_,i)=>'<path d="M0 -154V-207" transform="rotate('+i*360/slotsN+')"/>').join('')
+get('feeds').innerHTML=active.map((_,i)=>'<g transform="rotate('+i*360/feedsN+')"><path d="M0 -219V-298" stroke="url(#steel)" stroke-width="22"/><path d="M0 -219V-298" stroke="#132429" stroke-width="15"/><path d="M0 -219V-296" stroke="#8deff1" stroke-width="8"/><circle cy="-297" r="9" fill="#9af7fb"/></g>').join('')
+function paint(){
+ let n=active.filter(Boolean).length
+ get('count').textContent=n
+ get('label').textContent=n==1?'BRANCH LEFT':'BRANCHES LEFT'
+ get('reach').textContent=(n?slotsN:0)+' GROOVES LINKED'
+ get('link').style.opacity=n?1:0
+ get('mark').setAttribute('transform','rotate('+pos*360/feedsN+')')
+ Array.from(get('feeds').children).forEach((g,i)=>g.style.opacity=active[i]?1:.12)
+ get('caption').textContent=n==32?'Each branch meets a shared ring before the copper grooves begin. Follow the blue all the way round.':n?'Even with '+(32-n)+' gone, all 384 grooves still have a path to a feed. A path alone can’t tell us how much methane gets through.':'Now even the ring has no supply. Tap any broken branch to restore a path to all 384 grooves.'
+}
+function edit(e){
+ let p=new DOMPoint(e.clientX,e.clientY).matrixTransform(ring.getScreenCTM().inverse()),r=Math.hypot(p.x,p.y)
+ if(r<214||r>322)return
+ pos=(Math.round(Math.atan2(p.x,-p.y)*feedsN/(2*Math.PI))+feedsN)%feedsN
+ if(!down)value=!active[pos]
+ down=true;active[pos]=value;paint()
+}
+ring.onpointerdown=e=>{ring.setPointerCapture(e.pointerId);edit(e)}
+ring.onpointermove=e=>{if(e.buttons)edit(e)}
+ring.onpointerup=ring.onpointercancel=()=>down=false
+ring.onkeydown=e=>{if(e.key.startsWith('Arrow'))pos=(pos+(/Left|Up/.test(e.key)?31:1))%32;else if(e.key===' '||e.key==='Enter')active[pos]=!active[pos];else return;e.preventDefault();paint()}
+if(location.hash==='#poster'){document.body.className='poster';active.fill(false,1,6);active.fill(false,8,10)}
+paint()
+</script></html>

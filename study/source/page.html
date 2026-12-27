@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The last branch · Copper and methane</title>
+<style>
+:root{color-scheme:dark;--ink:#f5efe2;--ice:#80ede9;--rust:#ffad76;--dim:#b1babf}
+*{box-sizing:border-box}body{margin:0;background:#080b0f;color:var(--ink);font:16px/1.45 system-ui, sans-serif;overflow:hidden}
+main{position:fixed;inset:0;background:radial-gradient(ellipse at 59% 42%,#202c37 0%,#0d141c 38%,#06090d 77%);isolation:isolate}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none}
+header,footer{position:absolute;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{top:4%;font-size:13px;color:var(--dim)}footer{bottom:4%}
+a{color:inherit;text-decoration-color:#717e85;text-underline-offset:4px}a:hover{color:white}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(46px,5.35vw,108px)/.99 Georgia,serif;letter-spacing:-.055em;text-wrap:balance}h2{font-size:clamp(32px,3.2vw,52px)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:#10181acc;border:1px solid #ffffff40;padding:.62em 1em;border-radius:40px;font-size:14px;transition:.2s}button:hover,button:focus-visible{border-color:var(--ice);color:var(--ice)}button.primary{background:var(--ice);color:#071319;font-weight:650;border:0;padding:.85em 1.45em}
+article{position:absolute;left:5%;top:48%;transform:translateY(-50%);width:31%;pointer-events:none;text-shadow:0 2px 15px #070a0d}article button,article input{pointer-events:auto}#copy{font-size:clamp(16px,1.42vw,23px);margin:22px 0;max-width:27ch;text-wrap:pretty}.mono,label,small{font:12px/1.5 'Courier New',monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}#eyebrow{color:var(--rust);margin-bottom:22px}#temp{display:flex;align-items:center;gap:15px;margin:16px 0 6px}#temp strong{font:normal clamp(36px,4vw,80px)/1 Georgia;white-space:nowrap;letter-spacing:-.045em}#temp small{letter-spacing:.03em}#flow{font-size:15px;color:var(--ice)}.hot{color:#ff895b}.grey{color:#acb1b2!important}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}#guess{width:3em;text-align:center;background:#0a1219;border:1px solid #697378;border-radius:5px;padding:.32em;font-size:20px}#note{position:absolute;right:4%;bottom:15%;font-size:14px;width:19%;color:var(--dim);pointer-events:none}#note b{color:var(--ink)}#foot{max-width:58ch}#toast{position:absolute;top:12%;left:50%;transform:translateX(-50%);max-width:90%;padding:8px 14px;background:#0e151afa;border-radius:5px;color:var(--ice);font-size:14px;pointer-events:none}#toast:empty{display:none}
+dialog{max-height:90%;width:min(680px,93%);background:#111a21;border:1px solid #45535c;border-radius:8px;padding:28px;color:var(--ink)}dialog::backdrop{background:#000a}dialog p,dialog table{margin-top:14px}dialog h3{color:var(--rust);font-size:18px;margin-top:20px}dialog button{float:right;position:sticky;top:0}table{border-collapse:collapse;width:100%}td,th{font-size:14px;text-align:left;padding:6px;border-bottom:1px solid #ffffff21}#keys{font-size:12px;color:var(--dim);line-height:1.5}#actions{margin-top:24px}#close{font-size:18px}#warn{pointer-events:none;font-size:13px;margin-top:10px;color:var(--dim)}
+body[data-mode="skin"] main:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#070a0ef5,#080b0fc9 23%,transparent 47%,transparent 75%,#080a0fc2);pointer-events:none;z-index:-1}#metal{z-index:-2}
+@media(max-width:780px),(max-aspect-ratio:1/1){
+ header,footer{left:5%;right:5%}header{top:2.4%;font-size:11px}header span{max-width:66%}footer{bottom:2.3%}
+ article{top:10%;transform:none;width:90%}h1,h2{font-size:clamp(30px,7.7vw,50px);line-height:1.02}#eyebrow{margin-bottom:6px;font-size:10px}#copy{margin:8px 0;max-width:100%;font-size:15px}#note{bottom:10%;left:5%;width:90%;font-size:13px;max-height:64px}#actions{margin-top:9px}#temp{margin:8px 0 4px}#temp strong{font-size:32px}#temp small{font-size:11px}#flow,#warn{font-size:12px}#keys{display:none}button{font-size:12px}#toast{top:46%;z-index:2;width:max-content}#foot{font-size:10px;max-width:49%}
+ body[data-mode="skin"] main:after{background:linear-gradient(#070a0eff 0%,#080b0fce 30%,transparent 52%,transparent 64%,#080b0ffd 90%)}
+}
+@media(max-height:620px) and (orientation:landscape){article{top:49%;transform:translateY(-50%);width:36%}#eyebrow,#keys,#note{display:none}h1,h2{font-size:32px}#copy{font-size:14px;margin:8px 0}header,footer{font-size:10px}#actions{margin-top:8px}#temp strong{font-size:28px}#flow,#warn{font-size:12px}}
+#eyebrow,#foot{text-transform:none}
+body[data-mode=tree] #note{bottom:17%;right:auto;left:5%;width:27%;max-width:33ch}
+body[data-mode=tree] article{top:42%}
+@media(max-width:780px),(max-aspect-ratio:1/1){
+body[data-mode=tree] #note{bottom:10%;width:90%;max-width:none}
+body[data-mode=tree] article{top:10%}
+body[data-mode=tree] main:after{position:absolute;inset:0;content:"";pointer-events:none;z-index:-1;background:linear-gradient(#090c11 0%,#090c11ee 29%,transparent 45%,transparent 77%,#080c11 90%)}
+} @media(min-width:781px) and (min-height:621px) and (orientation:landscape){
+#turn{position:absolute;top:calc(100% + 10px);left:0}
+}
+#note button{pointer-events:auto;color:var(--ice);background:none;border:0;border-radius:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
+.compare td:not(:first-child),.compare th:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cool{color:var(--ice)}
+@media(max-width:500px){
+ dialog{padding:17px} .compare td,.compare th{font-size:13px;padding:6px 3px}
+ body[data-mode=skin] #note{bottom:10.3%;max-height:none;line-height:1.28}
+}
+</style>
+<main>
+<canvas id="metal"></canvas><canvas id="touch" aria-label="Interactive engine and groove" tabindex="0"></canvas>
+<header><span>After <a target="_blank" rel="noopener" href="https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26">Most engines are bolted together</a> by Engine Teams</span><button id="method">Evidence ↗</button></header>
+<article><p class="mono" id="eyebrow"></p><h1 id="title">The last branch</h1><p id="copy">Opening the cooling model…</p><div id="temp" aria-live="polite"></div><div id="flow"></div><div id="warn"></div><div id="actions" class="row"></div></article>
+<div id="note"></div><div id="toast" role="status"></div>
+<footer><span class="mono" id="foot"></span><div id="keys"></div><div class="row" id="nav"></div></footer>
+</main>
+<dialog id="paper"><button id="close" aria-label="Close">×</button><div id="details"></div></dialog>
+<script>window.onerror=function(m){document.getElementById('copy').textContent='The calculation stopped. '+m}
+;/*BUNDLE*/</script></html>

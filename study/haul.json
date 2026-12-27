@@ -1,0 +1,375 @@
+{
+  "title": "The last branch",
+  "line": "How many branches can the engine lose? Break the metal tree, then see why the same grain can cool one model and heat the other.",
+  "change": "After a stroke, choose “Which mattered more?” to compare three heat laws on both temperature scales. Photo comparison failed. Private review only.",
+  "answer": "The ring joins all 32 feeds. On the parent baseline two opposite tips give 968 K (956 to 1,013). One gives 1,145 K. Changing from 0.5 to 3.125 µm with all tips present cools that model by 62 K but heats the direct model by 15 K. Neither is validated.",
+  "start": {
+    "path": "index.html",
+    "poster": "poster.png",
+    "label": "Break off branches, then stroke a groove"
+  },
+  "goods": [
+    {
+      "path": "post.md",
+      "label": "Results, predictions and their limits"
+    },
+    {
+      "path": "contrast.csv",
+      "label": "What changes when the pressure fit comes off"
+    },
+    {
+      "path": "contrast-check.json",
+      "label": "Six paired grid checks for the sign reversal"
+    },
+    {
+      "path": "sign-threshold.json",
+      "label": "The crossover in assumed pressure loss"
+    },
+    {
+      "path": "curves.svg",
+      "label": "Flow and hottest copper for both baselines"
+    },
+    {
+      "path": "one.png",
+      "label": "One tip still connected"
+    },
+    {
+      "path": "groove.png",
+      "label": "The illustrative grain field in the same light"
+    },
+    {
+      "path": "misses.md",
+      "label": "All five blind comparisons"
+    },
+    {
+      "path": "misses.csv",
+      "label": "All points, sorted against their allowances"
+    },
+    {
+      "path": "probes.md",
+      "label": "Why the 117 K miss persists at exact sites"
+    },
+    {
+      "path": "breaking.csv",
+      "label": "Three finishes and sampled extremes"
+    },
+    {
+      "path": "fixed-skin.csv",
+      "label": "Original geometry, fixed supply"
+    },
+    {
+      "path": "power.csv",
+      "label": "Redrawn profiles with four heat laws"
+    },
+    {
+      "path": "redraw.csv",
+      "label": "First coarse screen"
+    },
+    {
+      "path": "crossover.json",
+      "label": "Exponents where two finishes tie"
+    },
+    {
+      "path": "search.md",
+      "label": "What changed in the finer search"
+    },
+    {
+      "path": "redrawn.json",
+      "label": "Dimensions and sections"
+    },
+    {
+      "path": "redrawn.3mf",
+      "label": "Six grooves of the exploratory redraw"
+    },
+    {
+      "path": "posted.3mf",
+      "label": "Initial six-groove model"
+    },
+    {
+      "path": "reconstructed.3mf",
+      "label": "Revised six-groove contour"
+    },
+    {
+      "path": "sector.md",
+      "label": "Local SST and the sixteen-share jet"
+    },
+    {
+      "path": "second.md",
+      "label": "Independent pressure and thermal estimates"
+    },
+    {
+      "path": "cycle.md",
+      "label": "Restraint, creep and rupture limits"
+    },
+    {
+      "path": "testing.md",
+      "label": "Visitor and photo reviews"
+    },
+    {
+      "path": "distance.md",
+      "label": "Independent assessment"
+    },
+    {
+      "path": "ports.json",
+      "label": "SI contracts"
+    },
+    {
+      "path": "records.json",
+      "label": "Twelve checks"
+    },
+    {
+      "path": "README.md",
+      "label": "Files and reproduction"
+    },
+    {
+      "path": "repeat.json",
+      "label": "Numerical replay, byte for byte"
+    },
+    {
+      "path": "display-check.json",
+      "label": "All plotted temperature bands replayed"
+    }
+  ],
+  "films": [],
+  "breaks": [
+    {
+      "path": "misses.md",
+      "label": "No blind case passed completely. Independent Haynes inputs are missing.",
+      "fixed": false
+    },
+    {
+      "path": "sector.md",
+      "label": "Strongest jet differs by 49% on a coarse grid.",
+      "fixed": false
+    },
+    {
+      "path": "testing.md",
+      "label": "Photo and visitor gates missed. No representative GPU timing.",
+      "fixed": false
+    },
+    {
+      "path": "post.md",
+      "label": "Direct intact reading above the limit. No validated life or methane heat law.",
+      "fixed": false
+    }
+  ],
+  "also": [
+    {
+      "path": "source/",
+      "label": "Generator, display mesh, solver code and methods"
+    }
+  ],
+  "sources": [
+    {
+      "what": "Most engines are bolted together. Rounded assembly, group paths and measured dimensions.",
+      "maker": "Engine Teams",
+      "address": "https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26",
+      "licence": "unknown",
+      "in": [
+        "index.html",
+        "one.png",
+        "poster.png",
+        "groove.png",
+        "source/assembly.json",
+        "ring.html",
+        "ring.png",
+        "reconstructed.3mf",
+        "posted.3mf",
+        "redrawn.3mf",
+        "curves.svg",
+        "crossover.json",
+        "sign-threshold.json",
+        "contrast-check.json",
+        "contrast.csv"
+      ]
+    },
+    {
+      "what": "Three.js",
+      "maker": "Three.js contributors",
+      "address": "https://github.com/mrdoob/three.js/tree/r180",
+      "licence": "MIT",
+      "in": [
+        "index.html"
+      ]
+    },
+    {
+      "what": "Methane properties",
+      "maker": "CoolProp contributors",
+      "address": "https://coolprop.org",
+      "licence": "MIT",
+      "in": [
+        "index.html",
+        "thermal-cases.json",
+        "thermal-map.json",
+        "table.json",
+        "breaking.csv",
+        "power.csv",
+        "fixed-skin.csv",
+        "redraw.csv",
+        "curves.svg",
+        "crossover.json",
+        "sign-threshold.json",
+        "contrast-check.json",
+        "contrast.csv"
+      ]
+    },
+    {
+      "what": "Table 5 rough-channel data",
+      "maker": "Searle et al.",
+      "address": "https://www.osti.gov/biblio/1819281",
+      "licence": "unknown",
+      "in": [
+        "index.html",
+        "calibrate.md",
+        "source/fit.py",
+        "table.json",
+        "thermal-map.json",
+        "curves.svg",
+        "crossover.json",
+        "sign-threshold.json",
+        "contrast-check.json",
+        "contrast.csv"
+      ]
+    },
+    {
+      "what": "Printed-channel measurements",
+      "maker": "Gradl, Cervone and Colonna",
+      "address": "https://doi.org/10.1016/j.matdes.2025.113673",
+      "licence": "unknown",
+      "in": [
+        "calibrate.md",
+        "search.md",
+        "index.html"
+      ]
+    },
+    {
+      "what": "Coupon side lengths",
+      "maker": "Stimpson et al.",
+      "address": "https://www.researchgate.net/publication/286393549_Roughness_Effects_on_Flow_and_Heat_Transfer_for_Additively_Manufactured_Channels",
+      "licence": "unknown",
+      "in": [
+        "search.md",
+        "redrawn.json",
+        "redrawn.3mf"
+      ]
+    },
+    {
+      "what": "Metal and heat handbook",
+      "maker": "Tangle Discovery",
+      "address": "https://github.com/tangle-discovery/rocket-handbook/tree/5be7fa5/handbook",
+      "licence": "unknown",
+      "in": [
+        "source/thermal.md",
+        "one.png",
+        "groove.png",
+        "index.html"
+      ]
+    },
+    {
+      "what": "Copper optical coefficients",
+      "maker": "Mitsuba contributors",
+      "address": "https://github.com/mitsuba-renderer/mitsuba3",
+      "licence": "unknown",
+      "in": [
+        "one.png",
+        "groove.png",
+        "poster.png"
+      ]
+    },
+    {
+      "what": "Contrast curve",
+      "maker": "Krzysztof Narkowicz",
+      "address": "https://knarkowicz.wordpress.com/2016/01/06/aces-filmic-tone-mapping-curve/",
+      "licence": "unknown",
+      "in": [
+        "one.png",
+        "groove.png",
+        "poster.png"
+      ]
+    },
+    {
+      "what": "Copper material data",
+      "maker": "NASA",
+      "address": "https://ntrs.nasa.gov/api/citations/20120001785/downloads/20120001785.pdf",
+      "licence": "unknown",
+      "in": [
+        "cycle.md",
+        "cycle.json",
+        "life.md"
+      ]
+    },
+    {
+      "what": "Midlife stress data",
+      "maker": "Demeneghi et al.",
+      "address": "https://doi.org/10.1111/ffe.14526",
+      "licence": "unknown",
+      "in": [
+        "cycle.md",
+        "cycle.json"
+      ]
+    },
+    {
+      "what": "Blind comparison data",
+      "maker": "Porto",
+      "address": "https://pages.up.pt/~up209751/pdfs/JFE2006_Tee_paper.pdf",
+      "licence": "unknown",
+      "in": [
+        "misses.md",
+        "misses.csv",
+        "source/score.py",
+        "index.html"
+      ]
+    },
+    {
+      "what": "Blind comparison data",
+      "maker": "Oak Ridge",
+      "address": "https://www.osti.gov/pages/servlets/purl/2429856",
+      "licence": "unknown",
+      "in": [
+        "misses.md",
+        "misses.csv",
+        "source/score.py",
+        "index.html"
+      ]
+    },
+    {
+      "what": "Blind comparison data",
+      "maker": "Ceglie",
+      "address": "https://www.politesi.polimi.it/retrieve/0daecbe3-179c-45b5-907c-ed8cc2a9853c/2026_03_Ceglie.pdf",
+      "licence": "unknown",
+      "in": [
+        "misses.md",
+        "misses.csv",
+        "source/score.py",
+        "index.html"
+      ]
+    },
+    {
+      "what": "Blind comparison data",
+      "maker": "DLR chamber",
+      "address": "https://www.jstage.jst.go.jp/article/tastj/19/1/19_19.96/_pdf/-char/en",
+      "licence": "unknown",
+      "in": [
+        "misses.md",
+        "misses.csv",
+        "source/score.py",
+        "index.html",
+        "probes.csv",
+        "probes.md",
+        "source/probes.py"
+      ]
+    },
+    {
+      "what": "Blind comparison data",
+      "maker": "DLR panels",
+      "address": "https://elib.dlr.de/213982/1/DLR-FB-2025-10%282%29.pdf",
+      "licence": "unknown",
+      "in": [
+        "misses.md",
+        "misses.csv",
+        "source/score.py",
+        "index.html"
+      ]
+    }
+  ]
+}

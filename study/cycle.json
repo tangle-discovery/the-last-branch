@@ -1,0 +1,1230 @@
+{
+  "source_geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+  "geometry": "8a9917c6ba275eac5672ceb83846cc8726fd3448ef73d51f3951e9edf4a551fd",
+  "baseline_geometry": "2ce6e62a3192bf9e8e99718718d32d84e02a510a119e1c4cbe20ac5f9245ddde",
+  "restraint_fractions": [
+    0,
+    0.25,
+    0.5,
+    1
+  ],
+  "reference_C": 400,
+  "modulus_MPa": 80000.0,
+  "thermal_expansion_per_million_K": {
+    "400": 17.1,
+    "500": 17.7,
+    "600": 18.2,
+    "700": 18.7,
+    "800": 19.4
+  },
+  "coupon_columns": [
+    "C",
+    "range_pct",
+    "mean_cycles",
+    "sd_cycles",
+    "first_MPa",
+    "mid_MPa"
+  ],
+  "coupons": [
+    [
+      400,
+      0.7,
+      2468,
+      787,
+      136.8,
+      127.0
+    ],
+    [
+      400,
+      1,
+      1131,
+      175,
+      144.3,
+      129.7
+    ],
+    [
+      400,
+      2,
+      237,
+      156,
+      156.7,
+      148.5
+    ],
+    [
+      600,
+      0.7,
+      2290,
+      283,
+      113.9,
+      96.4
+    ],
+    [
+      600,
+      1,
+      843,
+      160,
+      114.0,
+      97.6
+    ],
+    [
+      600,
+      2,
+      244,
+      49,
+      119.6,
+      102.4
+    ],
+    [
+      800,
+      0.7,
+      1793,
+      31,
+      69.9,
+      55.7
+    ],
+    [
+      800,
+      1,
+      500,
+      6,
+      69.6,
+      57.9
+    ],
+    [
+      800,
+      2,
+      163,
+      68,
+      71.1,
+      57.6
+    ]
+  ],
+  "as_extruded_run40_fit": {
+    "temperature_C": 650,
+    "stress_MPa": 35,
+    "rate_per_s": 1.0542507471588683e-07,
+    "rupture_h": 122.39016139487404
+  },
+  "as_extruded_log_residual_factors": [
+    1.7298163592151015,
+    1.6595869074375607
+  ],
+  "time_fraction_is_not_cycle_life": true,
+  "engine_life": null,
+  "candidate": {
+    "throat": {
+      "geometry": "8a9917c6ba275eac5672ceb83846cc8726fd3448ef73d51f3951e9edf4a551fd",
+      "z_mm": 0,
+      "bulk_K": 334.72953154332413,
+      "wall_K": 871.5231714694751,
+      "wall_C": 598.3731714694751,
+      "section_energy_error": 1.290079154614432e-13,
+      "cycles_to_failure": null,
+      "history": [
+        {
+          "restraint": 0.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.25,
+          "loop_1": {
+            "mechanical_range_pct": 0.08763495842930288,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 70.10796674344232,
+            "hot_stress_MPa": -70.10796674344232,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.08763495842930288,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 70.10796674344232,
+            "hot_stress_MPa": -70.10796674344232,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.10059217877153152,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 80.47374301722522,
+            "hot_stress_MPa": -80.47374301722522,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.08763495842930288,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 70.10796674344232,
+            "hot_stress_MPa": -70.10796674344232,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.08763495842930288,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 70.1079667434423,
+            "hot_stress_MPa": -48.93055298957462,
+            "cool_stress_MPa": 21.177413753867686,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.5,
+          "loop_1": {
+            "mechanical_range_pct": 0.17526991685860577,
+            "plastic_range_pct": 0.05294353438466922,
+            "stress_range_MPa": 147.85726805188878,
+            "hot_stress_MPa": -97.86110597914924,
+            "cool_stress_MPa": 42.35482750773537,
+            "plastic_work_MJ_m3": 0.05376075927636939,
+            "irreversible_increment_pct": -0.05294353438466922,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.17526991685860577,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 140.2159334868846,
+            "hot_stress_MPa": -97.86110597914924,
+            "cool_stress_MPa": 42.35482750773537,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.20118435754306305,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 160.94748603445043,
+            "hot_stress_MPa": -97.86110597914923,
+            "cool_stress_MPa": 63.08638005530119,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.17526991685860577,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 140.21593348688464,
+            "hot_stress_MPa": -114.24646452237452,
+            "cool_stress_MPa": 25.9694689645101,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.17526991685860577,
+            "plastic_range_pct": 0.033044225621637516,
+            "stress_range_MPa": 116.32766451124267,
+            "hot_stress_MPa": -48.93055298957462,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.0374559628197177,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 1.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.35053983371721154,
+            "plastic_range_pct": 0.22821345124327502,
+            "stress_range_MPa": 245.70927557103414,
+            "hot_stress_MPa": -97.86110597914924,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.3273754341455916,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.35053983371721154,
+            "plastic_range_pct": 0.06608845124327503,
+            "stress_range_MPa": 232.65532902248535,
+            "hot_stress_MPa": -97.86110597914924,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.1498238512788708,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.4023687150861261,
+            "plastic_range_pct": 0.11791733261218958,
+            "stress_range_MPa": 235.83921842457042,
+            "hot_stress_MPa": -97.86110597914924,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.26687611121866006,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.35053983371721154,
+            "plastic_range_pct": 0.027356753064243403,
+            "stress_range_MPa": 260.34967665103204,
+            "hot_stress_MPa": -114.24646452237452,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.0706410356465586,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.35053983371721154,
+            "plastic_range_pct": 0.2083141424802433,
+            "stress_range_MPa": 122.53624884530856,
+            "hot_stress_MPa": -48.93055298957462,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.23553053993912573,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        }
+      ]
+    },
+    "critical": {
+      "geometry": "8a9917c6ba275eac5672ceb83846cc8726fd3448ef73d51f3951e9edf4a551fd",
+      "z_mm": -19.0,
+      "bulk_K": 352.39855902992167,
+      "wall_K": 888.0840366347501,
+      "wall_C": 614.9340366347501,
+      "section_energy_error": 6.130651541980114e-13,
+      "cycles_to_failure": null,
+      "history": [
+        {
+          "restraint": 0.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.25,
+          "loop_1": {
+            "mechanical_range_pct": 0.09518392575944928,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 76.14714060755942,
+            "hot_stress_MPa": -76.14714060755942,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.09518392575944928,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 76.14714060755942,
+            "hot_stress_MPa": -76.14714060755942,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.10935558250610668,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 87.48446600488533,
+            "hot_stress_MPa": -87.48446600488533,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.09518392575944928,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 76.14714060755942,
+            "hot_stress_MPa": -76.14714060755942,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.09518392575944928,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 76.14714060755944,
+            "hot_stress_MPa": -47.31779686400105,
+            "cool_stress_MPa": 28.82934374355838,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.5,
+          "loop_1": {
+            "mechanical_range_pct": 0.19036785151889857,
+            "plastic_range_pct": 0.07207335935889594,
+            "stress_range_MPa": 163.21084847120258,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 57.65868748711676,
+            "plastic_work_MJ_m3": 0.07212934361312505,
+            "irreversible_increment_pct": -0.07207335935889594,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.19036785151889857,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 152.29428121511887,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 57.65868748711676,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.21871116501221335,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 174.9689320097707,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 80.33333828176858,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.19036785151889857,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 152.29428121511884,
+            "hot_stress_MPa": -110.68464386708547,
+            "cool_stress_MPa": 41.609637348033374,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.19036785151889857,
+            "plastic_range_pct": 0.05015810543889726,
+            "stress_range_MPa": 116.40245403939781,
+            "hot_stress_MPa": -47.31779686400105,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.05603962402933651,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 1.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.38073570303779714,
+            "plastic_range_pct": 0.2624412108777945,
+            "stress_range_MPa": 245.9462039768478,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.40168982704872264,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.38073570303779714,
+            "plastic_range_pct": 0.10031621087779452,
+            "stress_range_MPa": 232.80490807879562,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.22415849611734603,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.4374223300244267,
+            "plastic_range_pct": 0.15700283786442407,
+            "stress_range_MPa": 235.59713011288457,
+            "hot_stress_MPa": -94.6355937280021,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.3503515887152261,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.38073570303779714,
+            "plastic_range_pct": 0.06200489820394027,
+            "stress_range_MPa": 260.5962443668584,
+            "hot_stress_MPa": -110.68464386708548,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.15806280744553375,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.38073570303779714,
+            "plastic_range_pct": 0.24052595695779586,
+            "stress_range_MPa": 122.45564829522574,
+            "hot_stress_MPa": -47.31779686400105,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.2684032351694065,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 1.3877787807814457e-17,
+          "hypothetical_transfer": null
+        }
+      ]
+    },
+    "loss_bar": 104.49425926966131
+  },
+  "matched": {
+    "throat": {
+      "geometry": "2ce6e62a3192bf9e8e99718718d32d84e02a510a119e1c4cbe20ac5f9245ddde",
+      "z_mm": 0,
+      "bulk_K": 334.72953154332413,
+      "wall_K": 1039.5383093506055,
+      "wall_C": 766.3883093506055,
+      "section_energy_error": 8.496536807456323e-13,
+      "cycles_to_failure": null,
+      "history": [
+        {
+          "restraint": 0.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.25,
+          "loop_1": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.08520728204563982,
+            "stress_range_MPa": 156.0107316403671,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 68.16582563651185,
+            "plastic_work_MJ_m3": 0.06471364754018925,
+            "irreversible_increment_pct": -0.08520728204563982,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 132.73774623041666,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 68.16582563651185,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.19515803976735557,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 156.12643181388444,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 91.55451121997964,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 132.73774623041663,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 55.67595090625106,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.04450223241683033,
+            "stress_range_MPa": 104.40876823756192,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.04247284842164393,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.5,
+          "loop_1": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.25112946483366066,
+            "stress_range_MPa": 235.1073953117948,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.3199289237275367,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.08900446483366066,
+            "stress_range_MPa": 208.81753647512383,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.16989139368657571,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.39031607953471115,
+            "plastic_range_pct": 0.14747617879233016,
+            "stress_range_MPa": 214.63578282761145,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.2796139731826814,
+            "irreversible_increment_pct": -4.336808689942018e-17,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.05514212142083465,
+            "stress_range_MPa": 231.1223798852657,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.12131922652716193,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.21042441520485117,
+            "stress_range_MPa": 116.17477556032239,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.20180686856860378,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": {
+            "restraint": 0.5,
+            "loop_1": {
+              "mechanical_range_pct": 0.33184436557604163,
+              "plastic_range_pct": 0.25112946483366066,
+              "stress_range_MPa": 235.1073953117948,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.3196950576375601,
+              "irreversible_increment_pct": -0.162125,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "loop_3": {
+              "mechanical_range_pct": 0.33184436557604163,
+              "plastic_range_pct": 0.08900446483366062,
+              "stress_range_MPa": 208.81753647512383,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.16965752759659916,
+              "irreversible_increment_pct": 0.0,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "repeat_error_pct": 2.7755575615628914e-17
+          }
+        },
+        {
+          "restraint": 1.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.5829738304097023,
+            "stress_range_MPa": 245.87477556032238,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.9845662278907596,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.42084883040970233,
+            "stress_range_MPa": 232.34955112064478,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.8072274742744151,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.7806321590694223,
+            "plastic_range_pct": 0.5377922583270414,
+            "stress_range_MPa": 235.56791984173285,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 1.026646092693596,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.3869864869968763,
+            "stress_range_MPa": 260.29100727802546,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.859620058413587,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.5422687807808928,
+            "stress_range_MPa": 122.34933454365347,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.5249619530556174,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": {
+            "restraint": 1.0,
+            "loop_1": {
+              "mechanical_range_pct": 0.6636887311520833,
+              "plastic_range_pct": 0.5829738304097023,
+              "stress_range_MPa": 245.87477556032238,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.984332361800783,
+              "irreversible_increment_pct": -0.16212500000000002,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "loop_3": {
+              "mechanical_range_pct": 0.6636887311520833,
+              "plastic_range_pct": 0.4208488304097023,
+              "stress_range_MPa": 232.34955112064478,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.8069936081844384,
+              "irreversible_increment_pct": -2.168404344971009e-17,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "repeat_error_pct": 5.551115123125783e-17
+          }
+        }
+      ]
+    },
+    "critical": {
+      "geometry": "2ce6e62a3192bf9e8e99718718d32d84e02a510a119e1c4cbe20ac5f9245ddde",
+      "z_mm": 0.0,
+      "bulk_K": 334.72953154332413,
+      "wall_K": 1039.5383093506055,
+      "wall_C": 766.3883093506055,
+      "section_energy_error": 8.496536807456323e-13,
+      "cycles_to_failure": null,
+      "history": [
+        {
+          "restraint": 0.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.0,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 0.0,
+            "hot_stress_MPa": -0.0,
+            "cool_stress_MPa": -0.0,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.25,
+          "loop_1": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.08520728204563982,
+            "stress_range_MPa": 156.0107316403671,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 68.16582563651185,
+            "plastic_work_MJ_m3": 0.06471364754018925,
+            "irreversible_increment_pct": -0.08520728204563982,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 132.73774623041666,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 68.16582563651185,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.19515803976735557,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 156.12643181388444,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 91.55451121997964,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.0,
+            "stress_range_MPa": 132.73774623041663,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 55.67595090625106,
+            "plastic_work_MJ_m3": 0.0,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.16592218278802082,
+            "plastic_range_pct": 0.04450223241683033,
+            "stress_range_MPa": 104.40876823756192,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.04247284842164393,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": null
+        },
+        {
+          "restraint": 0.5,
+          "loop_1": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.25112946483366066,
+            "stress_range_MPa": 235.1073953117948,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.3199289237275367,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.08900446483366066,
+            "stress_range_MPa": 208.81753647512383,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.16989139368657571,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.39031607953471115,
+            "plastic_range_pct": 0.14747617879233016,
+            "stress_range_MPa": 214.63578282761145,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.2796139731826814,
+            "irreversible_increment_pct": -4.336808689942018e-17,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.05514212142083465,
+            "stress_range_MPa": 231.1223798852657,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.12131922652716193,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.33184436557604163,
+            "plastic_range_pct": 0.21042441520485117,
+            "stress_range_MPa": 116.17477556032239,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.20180686856860378,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": {
+            "restraint": 0.5,
+            "loop_1": {
+              "mechanical_range_pct": 0.33184436557604163,
+              "plastic_range_pct": 0.25112946483366066,
+              "stress_range_MPa": 235.1073953117948,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.3196950576375601,
+              "irreversible_increment_pct": -0.162125,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "loop_3": {
+              "mechanical_range_pct": 0.33184436557604163,
+              "plastic_range_pct": 0.08900446483366062,
+              "stress_range_MPa": 208.81753647512383,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.16965752759659916,
+              "irreversible_increment_pct": 0.0,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "repeat_error_pct": 2.7755575615628914e-17
+          }
+        },
+        {
+          "restraint": 1.0,
+          "loop_1": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.5829738304097023,
+            "stress_range_MPa": 245.87477556032238,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.9845662278907596,
+            "irreversible_increment_pct": -0.162125,
+            "tensile_coupon_sensitivity": null
+          },
+          "loop_3": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.42084883040970233,
+            "stress_range_MPa": 232.34955112064478,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 0.8072274742744151,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "repeat_error_pct": 0.0,
+          "secant_sensitivity": {
+            "mechanical_range_pct": 0.7806321590694223,
+            "plastic_range_pct": 0.5377922583270414,
+            "stress_range_MPa": 235.56791984173285,
+            "hot_stress_MPa": -64.5719205939048,
+            "cool_stress_MPa": 129.7,
+            "plastic_work_MJ_m3": 1.026646092693596,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "first_cap_sensitivity": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.3869864869968763,
+            "stress_range_MPa": 260.29100727802546,
+            "hot_stress_MPa": -77.06179532416559,
+            "cool_stress_MPa": 144.3,
+            "plastic_work_MJ_m3": 0.859620058413587,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "half_cap_sensitivity": {
+            "mechanical_range_pct": 0.6636887311520833,
+            "plastic_range_pct": 0.5422687807808928,
+            "stress_range_MPa": 122.34933454365347,
+            "hot_stress_MPa": -32.2859602969524,
+            "cool_stress_MPa": 64.85,
+            "plastic_work_MJ_m3": 0.5249619530556174,
+            "irreversible_increment_pct": 0.0,
+            "tensile_coupon_sensitivity": null
+          },
+          "step_error_pct": 0.0,
+          "hypothetical_transfer": {
+            "restraint": 1.0,
+            "loop_1": {
+              "mechanical_range_pct": 0.6636887311520833,
+              "plastic_range_pct": 0.5829738304097023,
+              "stress_range_MPa": 245.87477556032238,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.984332361800783,
+              "irreversible_increment_pct": -0.16212500000000002,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "loop_3": {
+              "mechanical_range_pct": 0.6636887311520833,
+              "plastic_range_pct": 0.4208488304097023,
+              "stress_range_MPa": 232.34955112064478,
+              "hot_stress_MPa": -64.5719205939048,
+              "cool_stress_MPa": 129.7,
+              "plastic_work_MJ_m3": 0.8069936081844384,
+              "irreversible_increment_pct": -2.168404344971009e-17,
+              "tensile_coupon_sensitivity": {
+                "temperature_C": 500,
+                "stress_MPa": 113.64999999999999,
+                "rate_per_s": 2.0698616676368704e-06,
+                "rupture_h": 9.971284425776837,
+                "stress_after_MPa": 113.48562760520925,
+                "creep_strain": 2.054654934884326e-06,
+                "rupture_time_fraction": 2.7679992543751812e-05
+              }
+            },
+            "repeat_error_pct": 5.551115123125783e-17
+          }
+        }
+      ]
+    },
+    "loss_bar": 104.49425926965955
+  },
+  "posted": {
+    "share": 0.47676256201415707,
+    "domain": false,
+    "throat": {
+      "geometry": "11dfcdc8c3c701c705793ab46f4aaf434f954bdc2004a5a0235c8d5849b3e94b",
+      "z_mm": 0,
+      "bulk_K": 557.9500012536913,
+      "wall_K": 1314.9993276963583,
+      "wall_C": 1041.8493276963582,
+      "section_energy_error": 1.745270594710746e-13,
+      "cycles_to_failure": null,
+      "reason": "Outside the selected material temperature interval"
+    }
+  }
+}

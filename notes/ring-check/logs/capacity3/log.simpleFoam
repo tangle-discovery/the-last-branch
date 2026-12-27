@@ -1,0 +1,92 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : simpleFoam -case capacity3
+Date   : Dec 26 2026
+Time   : 11:45:09
+Host   : (taken out)
+PID    : (taken out)
+I/O    : uncollated
+Case   : (taken out)
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: no convergence criteria found. Calculations will run for 2 steps.
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type RAS
+Selecting RAS turbulence model kOmegaSST
+Selecting patchDistMethod meshWave
+RAS
+{
+    RASModel        kOmegaSST;
+    turbulence      on;
+    printCoeffs     on;
+    alphaK1         0.85;
+    alphaK2         1;
+    alphaOmega1     0.5;
+    alphaOmega2     0.856;
+    gamma1          0.555555555556;
+    gamma2          0.44;
+    beta1           0.075;
+    beta2           0.0828;
+    betaStar        0.09;
+    a1              0.31;
+    b1              1;
+    c1              10;
+    F3              false;
+    decayControl    false;
+    kInf            0;
+    omegaInf        0;
+}
+
+No MRF models present
+
+No finite volume options present
+
+Starting time loop
+
+Time = 1
+
+smoothSolver:  Solving for Ux, Initial residual = 0.999999992668, Final residual = 0.0159983741798, No Iterations 3
+smoothSolver:  Solving for Uy, Initial residual = 0.999999977716, Final residual = 0.0186981212988, No Iterations 3
+smoothSolver:  Solving for Uz, Initial residual = 1, Final residual = 0.0294433989175, No Iterations 3
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.00782410234904, No Iterations 13
+time step continuity errors : sum local = 0.0305659099462, global = 0.00817854636266, cumulative = 0.00817854636266
+smoothSolver:  Solving for omega, Initial residual = 0.0785793240954, Final residual = 0.00121135183937, No Iterations 3
+smoothSolver:  Solving for k, Initial residual = 0.999999999792, Final residual = 0.0157972323989, No Iterations 3
+ExecutionTime = 59.37 s  ClockTime = 60 s
+
+Time = 2
+
+smoothSolver:  Solving for Ux, Initial residual = 0.657904348868, Final residual = 0.0154876783841, No Iterations 3
+smoothSolver:  Solving for Uy, Initial residual = 0.681229911907, Final residual = 0.015212837244, No Iterations 3
+smoothSolver:  Solving for Uz, Initial residual = 0.661535462537, Final residual = 0.0144975620027, No Iterations 3
+GAMG:  Solving for p, Initial residual = 0.986085806668, Final residual = 0.0070370062624, No Iterations 6
+time step continuity errors : sum local = 0.32896301591, global = -0.11795088192, cumulative = -0.109772335558
+smoothSolver:  Solving for omega, Initial residual = 0.00330810621674, Final residual = 9.89710538312e-05, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.349934764868, Final residual = 0.0103559469787, No Iterations 2
+ExecutionTime = 90.53 s  ClockTime = 92 s
+
+End
+
