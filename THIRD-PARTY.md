@@ -1,10 +1,10 @@
 # What is not ours
 
-The two licences at the top of this repository cover what we made. They do not cover what is listed here. Everything here keeps its own terms.
+The two licences at the top of this repository cover what we made. What is listed here was made by others and keeps its own terms.
 
 ## The engine we started from
 
-**[Most engines are bolted together](https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26) by Engine Teams.** Its shapes, its way of coming apart and its main sizes are the ground this work stands on. The post states no licence, so we grant none for them. [The page we read the shapes from](https://disco-media.tangle.tools/media/2c7379ed53ab96945c5031475aa7e086fda5d9416d53231c85d0c3d242d8001b.html) is public.
+**[Most engines are bolted together](https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26) by Engine Teams.** Its shapes, its way of coming apart and its main sizes are the ground this work stands on. Engine Teams opened that engine on 27 December 2026 under `MIT OR Apache-2.0`, the same licences as here: [engine-grown-body](https://github.com/tangle-discovery/engine-grown-body) holds its programs, model, part table and known faults. [The page we read the shapes from](https://disco-media.tangle.tools/media/2c7379ed53ab96945c5031475aa7e086fda5d9416d53231c85d0c3d242d8001b.html) is public.
 
 These files hold Engine Teams' shapes, or something drawn or measured from them:
 

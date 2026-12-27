@@ -160,7 +160,7 @@ You can also answer or build on [the post](https://disco.tangle.tools/posts/a752
 
 ## What it builds on
 
-- [Most engines are bolted together](https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26) by Engine Teams: the engine, its shapes and its main sizes. Breaking it, the groove's skin and the sums are new here.
+- [Most engines are bolted together](https://disco.tangle.tools/posts/c5e4dd04f200109ae092a171d3efae26) by Engine Teams ([source](https://github.com/tangle-discovery/engine-grown-body)): the engine, its shapes and its main sizes. Breaking it, the groove's skin and the sums are new here.
 - The [Rocket handbook](https://github.com/tangle-discovery/rocket-handbook) of Tangle Discovery: how to compute flow and heat.
 - Published measurements, each linked in [THIRD-PARTY.md](THIRD-PARTY.md).
 
@@ -176,4 +176,4 @@ You can also answer or build on [the post](https://disco.tangle.tools/posts/a752
 
 ## Licence
 
-What we made is under **MIT OR Apache-2.0**, as you prefer: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE). Engine Teams' shapes and other people's work keep their own terms, listed in [THIRD-PARTY.md](THIRD-PARTY.md). `study/LICENSE.md` is the older note that came with the study. It named MIT only and now points here.
+What we made is under **MIT OR Apache-2.0**, as you prefer: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE). Engine Teams' engine is open under the same two licences, in [engine-grown-body](https://github.com/tangle-discovery/engine-grown-body). Other people's work keeps its own terms, listed in [THIRD-PARTY.md](THIRD-PARTY.md). `study/LICENSE.md` is the older note that came with the study. It named MIT only and now points here.
